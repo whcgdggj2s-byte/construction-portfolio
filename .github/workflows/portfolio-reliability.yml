@@ -1,0 +1,52 @@
+name: Portfolio availability and integrity
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/portfolio-reliability.yml"
+      - "index.html"
+      - "projects/**"
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * *"
+permissions: {}
+concurrency:
+  group: portfolio-reliability
+  cancel-in-progress: false
+jobs:
+  check-public-files:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify all dashboards and preview images
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures,hashlib,json,time,urllib.request
+          BASE="https://whcgdggj2s-byte.github.io/construction-portfolio/"
+          FILES=json.loads("[{\"path\":\"index.html\",\"sha\":\"a5bc9e0f0171204355b16f0955b78d961f3094ab\"},{\"path\":\"projects/01-riyadh-construction-kpis/index.html\",\"sha\":\"c3e4ea2f30906fbbc42a6130eb0718274956b2d2\"},{\"path\":\"projects/01-riyadh-construction-kpis/overview-preview.jpg\",\"sha\":\"1ea0179e04cfbcb40233524cd77d0a7e13638146\"},{\"path\":\"projects/02-jeddah-hospital-mep/index.html\",\"sha\":\"4253b82e19aadc44c071906964a132c18cbbab63\"},{\"path\":\"projects/02-jeddah-hospital-mep/preview.jpg\",\"sha\":\"aeeea29aee537162dd0cd9bfb67adead08b2e816\"},{\"path\":\"projects/03-taif-water-network/index.html\",\"sha\":\"e920654d319508beec806de9590cf5a84da2eedc\"},{\"path\":\"projects/03-taif-water-network/preview.jpg\",\"sha\":\"570995596002138c2b70addc7679d753fef8e011\"},{\"path\":\"projects/04-dammam-logistics-hub/index.html\",\"sha\":\"927ac93d8af33b7ebf248de7cbdea103b68cea7c\"},{\"path\":\"projects/04-dammam-logistics-hub/preview.jpg\",\"sha\":\"66c72f4fc29b9827853ffca2d4dc770462bbc422\"},{\"path\":\"projects/05-school-extension/School_Extension_Decision_Planner_Live.jpg\",\"sha\":\"26013f974f67846e284b51cf9eca180dffe795ec\"},{\"path\":\"projects/05-school-extension/index.html\",\"sha\":\"50529fbf7021a0a9f1e800858636ed98f9fe49cd\"},{\"path\":\"projects/05-school-extension/preview.jpg\",\"sha\":\"3639478025e33e240a8d647fe770276514f377be\"},{\"path\":\"projects/06-jeddah-apartments/index.html\",\"sha\":\"0204eebdfa128126109123faa37eb5a87bf68089\"},{\"path\":\"projects/06-jeddah-apartments/preview.png\",\"sha\":\"ea671dd0c0bd4d797683e2dc2b5bfc4902cb944c\"},{\"path\":\"projects/07-al-khobar-hospital-procurement/index.html\",\"sha\":\"5910b763894531da4187d07fb2c7ced6920f1408\"},{\"path\":\"projects/07-al-khobar-hospital-procurement/preview.png\",\"sha\":\"a4beb92f8d635a6c95f8cb66ba6c99dfdeb90004\"},{\"path\":\"projects/08-jeddah-hotel-changes/index.html\",\"sha\":\"21eefdaf392c77e5e3deaabdc5b770515400af37\"},{\"path\":\"projects/08-jeddah-hotel-changes/preview.png\",\"sha\":\"3740c4ea553f3ad3fd9f66bf12eec3a071b33a90\"},{\"path\":\"projects/09-dammam-hospital-lookahead/index.html\",\"sha\":\"f2f235bc7f31addb9d16c90c238ddcaa7ba733a1\"},{\"path\":\"projects/09-dammam-hospital-lookahead/preview.png\",\"sha\":\"f405401a99553649908720bc493819e7abd4abcb\"},{\"path\":\"projects/10-riyadh-office-design/index.html\",\"sha\":\"c00312d7e3830b77094f328b4e435f05ebb19947\"},{\"path\":\"projects/10-riyadh-office-design/preview.png\",\"sha\":\"99dac8f120d47ae142933680474a12fd23670fcd\"},{\"path\":\"projects/11-al-khobar-payment-review/index.html\",\"sha\":\"fe568542a87227f19cabd406579a733fe7deaa64\"},{\"path\":\"projects/11-al-khobar-payment-review/preview.png\",\"sha\":\"925ad22821e8a4dd0a5e0c19294eba6e29a5f34a\"},{\"path\":\"projects/12-jeddah-interchange-risk/index.html\",\"sha\":\"d5f005453671d5cfc9c8df3b7fd2ae0744cb2b97\"},{\"path\":\"projects/12-jeddah-interchange-risk/preview.png\",\"sha\":\"21752754158f39ae55e7d87fb4728e847b52b636\"},{\"path\":\"projects/13-riyadh-schedule-recovery/index.html\",\"sha\":\"a28ef1d1b5ffb8c374d35363b1c84d8eecfcae29\"},{\"path\":\"projects/13-riyadh-schedule-recovery/preview.png\",\"sha\":\"de79d1bded74572454f46bfd3c0a605716668d49\"},{\"path\":\"projects/14-jeddah-concrete-quality/index.html\",\"sha\":\"a000db31680f19c18210a426a8495824a2efd84b\"},{\"path\":\"projects/14-jeddah-concrete-quality/preview.png\",\"sha\":\"905c0dfc462f0f3a83f20d4bb29f2b23aecf361b\"}]")
+          def verify(item):
+              result={"path":item["path"]}
+              for attempt in range(3):
+                  try:
+                      request=urllib.request.Request(BASE+item["path"],headers={"User-Agent":"SultanPortfolioIntegrityCheck/1.0"})
+                      with urllib.request.urlopen(request,timeout=25) as response:
+                          body=response.read()
+                          result.update(status=response.status,content_type=response.headers.get_content_type())
+                      actual=hashlib.sha1(b"blob "+str(len(body)).encode()+b"\0"+body).hexdigest()
+                      expected_type="text/html" if item["path"].endswith(".html") else ("image/png" if item["path"].endswith(".png") else "image/jpeg")
+                      result.update(bytes=len(body),content_matches=actual==item["sha"],ok=result["status"]==200 and actual==item["sha"] and result["content_type"]==expected_type)
+                      if result["ok"]: return result
+                      result["error"]="Unexpected status, content or file type"
+                  except Exception as error:
+                      result.update(ok=False,error=type(error).__name__+": "+str(error))
+                  if attempt<2: time.sleep(3*(attempt+1))
+              return result
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              results=list(pool.map(verify,FILES))
+          report={"base_url":BASE,"checked_files":len(results),"project_pages":14,"all_passed":all(r["ok"] for r in results),"files":results}
+          print(json.dumps(report,indent=2))
+          if not report["all_passed"]:
+              print("::error::One or more portfolio files failed the availability or integrity check.")
+              raise SystemExit(1)
+          PY
