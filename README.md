@@ -18,3 +18,5 @@ Publish the `main` branch from the repository root through Settings → Pages. K
 Download or clone this repository for a complete offline backup. The files can also be moved to another static web host. No hosting provider can guarantee uninterrupted availability forever; preserve copies and account access.
 
 Projects 16–21 add crew planning, supplier performance, earned value, cash flow, programme reporting and material efficiency. Each opens with a full Project overview and supports scenario inputs, presentation mode, CSV/meeting-brief exports and JSON backup restoration.
+
+Visual redesign on 29 November 2026: projects 16–21 retain their data and four report sections, while using distinct subject-specific layouts and interactive charts, including defined percentages, pie/donut shares, flows, timelines, progress comparisons and cash curves.

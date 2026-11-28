@@ -26,3 +26,7 @@ The checker runs daily at 02:17 UTC (05:17 Saudi Arabia time), on relevant main-
 
 - https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository
 - https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages
+
+## Visual redesign — 29 November 2026
+
+The updated 21-project recovery package contains the six distinct dashboard designs, shared chart helpers, individual view files and themes, and the source of the preceding design. Input schemas, calculations, example data and public paths remain unchanged. Scenario JSON from the preceding design remains compatible.
