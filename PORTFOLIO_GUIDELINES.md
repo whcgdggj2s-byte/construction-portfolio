@@ -11,3 +11,5 @@ Every new dashboard must open with a dedicated **Project overview** section befo
 Keep simulated assumptions explicit. Do not invent real clients, contracts, outcomes or scope quantities. Preserve the established visual design and make the overview the first presentation slide too.
 
 This preference was requested by Sultan Mohsen Alwajeeh on 28 November 2026 and was applied to project 15. Earlier projects require a separate request to update.
+
+For tender comparisons, give cost, quality evidence and delivery time equal prominence. Use the same explicit quality requirements for all bids, explain the evidence behind each assessment, and show durations and assumed finish dates. Keep quality readiness separate from actual construction test results and identify every simulated assumption.
