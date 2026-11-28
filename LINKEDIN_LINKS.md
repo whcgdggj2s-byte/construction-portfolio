@@ -2,9 +2,7 @@
 
 Portfolio: https://whcgdggj2s-byte.github.io/construction-portfolio/
 
-These dashboards are hosted in Sultan Mohsen Alwajeeh’s own GitHub account. All 14 pages have been opened in a browser; the earlier HTTP checks returned 200 for each page and confirmed that the recovered dashboard scripts are unchanged. Project 14’s records, overdue filter, record details and presentation mode were also checked.
-
-Use each project’s matching link when adding its website attachment to LinkedIn.
+Use the matching URL when attaching a dashboard to a LinkedIn project. All projects and data are fictional portfolio simulations.
 
 | Project | Dashboard | Website |
 |---|---|---|
@@ -22,15 +20,14 @@ Use each project’s matching link when adding its website attachment to LinkedI
 | 12 | Jeddah Road Interchange Risk Review | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/12-jeddah-interchange-risk/) |
 | 13 | Riyadh Distribution Centre Schedule Recovery | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/13-riyadh-schedule-recovery/) |
 | 14 | Jeddah Residential Towers Concrete Quality | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/14-jeddah-concrete-quality/) |
-
 | 15 | Jeddah Connector Road Tender Comparison | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/15-jeddah-road-tender/) |
+| 16 | Riyadh Industrial Park — Crew & Productivity Planner | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/16-riyadh-crew-productivity/) |
+| 17 | Madinah Outpatient Centre — Supplier Performance & Expediting | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/17-madinah-supplier-performance/) |
+| 18 | Qassim Water Storage — Earned Value & Cost Forecast | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/18-qassim-earned-value/) |
+| 19 | Makkah Hotel Fit-out — Cash Flow & Working Capital | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/19-makkah-cash-flow/) |
+| 20 | Jeddah Capital Programme — PMO Exception Report | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/20-jeddah-pmo-report/) |
+| 21 | Tabuk Community Housing — Materials, Waste & Carbon Review | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/21-tabuk-material-efficiency/) |
 
-Project 15 added on 28 November 2026: eight calculation/data tests; 24 Chrome viewport/page checks; saved edits, cancellation, presentation, JSON backup restore and CSV/brief downloads checked. These viewport tests do not claim physical-device or every-browser coverage.
+Projects 16–21 added on 28 November 2026. They include a dedicated overview, cost/quality/time context, editable scenarios, presentation mode, and CSV, brief and JSON exports. Chrome layout and presentation checks covered phone, tablet, laptop and desktop viewport sizes; they do not imply every physical device or browser was tested.
 
-## Keeping the addresses stable
-
-Keep the GitHub account name, repository name and project folder names unchanged. Keep the repository public and GitHub Pages enabled. The complete source is stored in this repository and can be downloaded or cloned for backup. No provider can guarantee availability forever.
-
-Deployment checked: GitHub Pages run 45890778442, source commit 1f67988bdadf07d31599bf0181df3267f1effcf8.
-
-Verification covers page availability, preserved scripts and the listed browser controls; it does not claim that every input, formula or export has been re-audited.
+Keep the account, repository and folder names unchanged, and keep GitHub Pages enabled, to preserve the addresses. The source is portable to another static host.
