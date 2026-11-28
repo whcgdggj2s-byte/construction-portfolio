@@ -4,7 +4,7 @@ Portfolio: https://whcgdggj2s-byte.github.io/construction-portfolio/
 
 These dashboards are hosted in Sultan Mohsen Alwajeeh’s own GitHub account. All 14 pages have been opened in a browser; the earlier HTTP checks returned 200 for each page and confirmed that the recovered dashboard scripts are unchanged. Project 14’s records, overdue filter, record details and presentation mode were also checked.
 
-Keep existing LinkedIn project entries. Replace each old website attachment with its matching link below.
+Use each project’s matching link when adding its website attachment to LinkedIn.
 
 | Project | Dashboard | Website |
 |---|---|---|
@@ -22,6 +22,10 @@ Keep existing LinkedIn project entries. Replace each old website attachment with
 | 12 | Jeddah Road Interchange Risk Review | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/12-jeddah-interchange-risk/) |
 | 13 | Riyadh Distribution Centre Schedule Recovery | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/13-riyadh-schedule-recovery/) |
 | 14 | Jeddah Residential Towers Concrete Quality | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/14-jeddah-concrete-quality/) |
+
+| 15 | Jeddah Connector Road Tender Comparison | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/15-jeddah-road-tender/) |
+
+Project 15 added on 28 November 2026: eight calculation/data tests; 24 Chrome viewport/page checks; saved edits, cancellation, presentation, JSON backup restore and CSV/brief downloads checked. These viewport tests do not claim physical-device or every-browser coverage.
 
 ## Keeping the addresses stable
 

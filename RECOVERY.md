@@ -39,3 +39,7 @@ When intentionally updating a dashboard, review the change and update its baseli
 - https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository
 - https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages
 - https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows
+
+## Project 15 addition — 28 November 2026
+
+The 15-project snapshot is saved separately as `Sultan_15_Project_Recovery.zip`, with the complete website, source, preview images, current Git history and restoration instructions. The earlier 14-project recovery archive remains a historical snapshot. In project 15, use Download backup to retain browser-only bid edits, and Restore backup to load them on another device.

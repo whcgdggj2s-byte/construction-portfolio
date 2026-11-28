@@ -1,12 +1,12 @@
 # Sultan Mohsen Alwajeeh — Construction Portfolio
 
-Fourteen interactive civil engineering and project management studies covering planning, procurement, cost, quality, risk and project delivery. All project data is fictional and presented as portfolio simulations.
+Fifteen interactive civil engineering and project management studies covering planning, procurement, cost, quality, risk and project delivery. All project data is fictional and presented as portfolio simulations.
 
 The complete website source is stored in this repository. The dashboards use plain HTML, CSS and JavaScript; no build service, API key or application server is required.
 
 ## Website structure
 
-- `index.html`: portfolio directory with links to all 14 studies.
+- `index.html`: portfolio directory with links to all 15 studies.
 - `projects/`: each dashboard has its own stable folder and `index.html`.
 - Project preview images are included beside their dashboard.
 - `.nojekyll`: serves the static files directly on GitHub Pages.
