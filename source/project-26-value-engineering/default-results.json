@@ -1,0 +1,1431 @@
+{
+  "settings": {
+    "area": 18000,
+    "packageBudget": 8.1,
+    "years": 20,
+    "discountRate": 5,
+    "maxWeeks": 16,
+    "minEvidence": 80,
+    "maintenanceFactor": 100
+  },
+  "options": [
+    {
+      "id": "concrete",
+      "materials": 210,
+      "labour": 77,
+      "plant": 40,
+      "prelims": 23,
+      "annualRate": 4.5,
+      "renewalRate": 65,
+      "renewalInterval": 12,
+      "closureDays": 4,
+      "mobilisation": 3,
+      "installation": 8,
+      "curing": 2,
+      "handover": 1,
+      "evidence": 9,
+      "name": "Rigid concrete",
+      "short": "Concrete",
+      "color": "#6651df",
+      "letter": "A",
+      "description": "Slab-based concept. Inspect its renewal and delivery assumptions.",
+      "pending": "Operator maintenance acceptance",
+      "pattern": "slab",
+      "unitRate": 350,
+      "initial": 6.3,
+      "annual": 0.081,
+      "renewal": 1.17,
+      "pvMaintenance": 1.0094390377457385,
+      "pvRenewals": 0.6514997792677443,
+      "lifeCycle": 7.960938817013482,
+      "weeks": 14,
+      "evidencePct": 90,
+      "events": [
+        {
+          "year": 12,
+          "cost": 1.17,
+          "pv": 0.6514997792677443,
+          "closureDays": 4
+        }
+      ],
+      "closureDaysTotal": 4,
+      "curve": [
+        {
+          "year": 0,
+          "annual": 0,
+          "renewal": 0,
+          "discounted": 6.3,
+          "cumulative": 6.3
+        },
+        {
+          "year": 1,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.07714285714285714,
+          "cumulative": 6.377142857142857
+        },
+        {
+          "year": 2,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.07346938775510205,
+          "cumulative": 6.450612244897959
+        },
+        {
+          "year": 3,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.06997084548104955,
+          "cumulative": 6.5205830903790085
+        },
+        {
+          "year": 4,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.06663890045814243,
+          "cumulative": 6.5872219908371505
+        },
+        {
+          "year": 5,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.06346561948394516,
+          "cumulative": 6.650687610321096
+        },
+        {
+          "year": 6,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.06044344712756682,
+          "cumulative": 6.711131057448663
+        },
+        {
+          "year": 7,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.05756518774053983,
+          "cumulative": 6.7686962451892025
+        },
+        {
+          "year": 8,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.05482398832432365,
+          "cumulative": 6.823520233513526
+        },
+        {
+          "year": 9,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.05221332221364157,
+          "cumulative": 6.875733555727168
+        },
+        {
+          "year": 10,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.04972697353680149,
+          "cumulative": 6.92546052926397
+        },
+        {
+          "year": 11,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.04735902241600142,
+          "cumulative": 6.9728195516799705
+        },
+        {
+          "year": 12,
+          "annual": 0.081,
+          "renewal": 1.17,
+          "discounted": 0.6966036101401266,
+          "cumulative": 7.669423161820097
+        },
+        {
+          "year": 13,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.04295602940226886,
+          "cumulative": 7.712379191222366
+        },
+        {
+          "year": 14,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.040910504192637004,
+          "cumulative": 7.7532896954150035
+        },
+        {
+          "year": 15,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.03896238494536857,
+          "cumulative": 7.792252080360371
+        },
+        {
+          "year": 16,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.0371070332813034,
+          "cumulative": 7.829359113641675
+        },
+        {
+          "year": 17,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.03534003169647943,
+          "cumulative": 7.864699145338155
+        },
+        {
+          "year": 18,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.033657173044266124,
+          "cumulative": 7.898356318382421
+        },
+        {
+          "year": 19,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.03205445051834868,
+          "cumulative": 7.930410768900769
+        },
+        {
+          "year": 20,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.030528048112713035,
+          "cumulative": 7.960938817013482
+        }
+      ],
+      "gates": {
+        "budget": true,
+        "time": true,
+        "evidence": true
+      },
+      "eligible": true
+    },
+    {
+      "id": "asphalt",
+      "materials": 155,
+      "labour": 36,
+      "plant": 55,
+      "prelims": 24,
+      "annualRate": 10,
+      "renewalRate": 110,
+      "renewalInterval": 6,
+      "closureDays": 6,
+      "mobilisation": 2,
+      "installation": 6,
+      "curing": 1,
+      "handover": 1,
+      "evidence": 8,
+      "name": "Heavy-duty asphalt",
+      "short": "Asphalt",
+      "color": "#087e8b",
+      "letter": "B",
+      "description": "Surface-course concept. Inspect its upkeep and delivery assumptions.",
+      "pending": "Trial area and operator maintenance acceptance",
+      "pattern": "aggregate",
+      "unitRate": 270,
+      "initial": 4.86,
+      "annual": 0.18,
+      "renewal": 1.98,
+      "pvMaintenance": 2.243197861657196,
+      "pvRenewals": 3.402775469969706,
+      "lifeCycle": 10.505973331626903,
+      "weeks": 10,
+      "evidencePct": 80,
+      "events": [
+        {
+          "year": 6,
+          "cost": 1.98,
+          "pv": 1.4775064853405222,
+          "closureDays": 6
+        },
+        {
+          "year": 12,
+          "cost": 1.98,
+          "pv": 1.1025380879915674,
+          "closureDays": 6
+        },
+        {
+          "year": 18,
+          "cost": 1.98,
+          "pv": 0.8227308966376163,
+          "closureDays": 6
+        }
+      ],
+      "closureDaysTotal": 18,
+      "curve": [
+        {
+          "year": 0,
+          "annual": 0,
+          "renewal": 0,
+          "discounted": 4.86,
+          "cumulative": 4.86
+        },
+        {
+          "year": 1,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.1714285714285714,
+          "cumulative": 5.031428571428572
+        },
+        {
+          "year": 2,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.16326530612244897,
+          "cumulative": 5.19469387755102
+        },
+        {
+          "year": 3,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.15549076773566567,
+          "cumulative": 5.350184645286687
+        },
+        {
+          "year": 4,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.1480864454625387,
+          "cumulative": 5.498271090749225
+        },
+        {
+          "year": 5,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.14103470996432257,
+          "cumulative": 5.639305800713547
+        },
+        {
+          "year": 6,
+          "annual": 0.18,
+          "renewal": 1.98,
+          "discounted": 1.611825256735115,
+          "cumulative": 7.251131057448663
+        },
+        {
+          "year": 7,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.12792263942342183,
+          "cumulative": 7.379053696872085
+        },
+        {
+          "year": 8,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.12183108516516365,
+          "cumulative": 7.500884782037248
+        },
+        {
+          "year": 9,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.11602960491920347,
+          "cumulative": 7.616914386956452
+        },
+        {
+          "year": 10,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.11050438563733664,
+          "cumulative": 7.727418772593789
+        },
+        {
+          "year": 11,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.1052422720355587,
+          "cumulative": 7.832661044629347
+        },
+        {
+          "year": 12,
+          "annual": 0.18,
+          "renewal": 1.98,
+          "discounted": 1.202768823263528,
+          "cumulative": 9.035429867892876
+        },
+        {
+          "year": 13,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.095457843116153,
+          "cumulative": 9.130887711009027
+        },
+        {
+          "year": 14,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.09091223153919333,
+          "cumulative": 9.221799942548222
+        },
+        {
+          "year": 15,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.08658307765637459,
+          "cumulative": 9.308383020204595
+        },
+        {
+          "year": 16,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.08246007395845201,
+          "cumulative": 9.39084309416305
+        },
+        {
+          "year": 17,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.07853340376995428,
+          "cumulative": 9.469376497933002
+        },
+        {
+          "year": 18,
+          "annual": 0.18,
+          "renewal": 1.98,
+          "discounted": 0.8975246145137633,
+          "cumulative": 10.366901112446765
+        },
+        {
+          "year": 19,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.07123211226299707,
+          "cumulative": 10.438133224709762
+        },
+        {
+          "year": 20,
+          "annual": 0.18,
+          "renewal": 0,
+          "discounted": 0.06784010691714007,
+          "cumulative": 10.505973331626903
+        }
+      ],
+      "gates": {
+        "budget": true,
+        "time": true,
+        "evidence": true
+      },
+      "eligible": true
+    },
+    {
+      "id": "blocks",
+      "materials": 155,
+      "labour": 88,
+      "plant": 35,
+      "prelims": 42,
+      "annualRate": 7,
+      "renewalRate": 75,
+      "renewalInterval": 8,
+      "closureDays": 3,
+      "mobilisation": 2,
+      "installation": 8,
+      "curing": 0,
+      "handover": 2,
+      "evidence": 7,
+      "name": "Concrete block paving",
+      "short": "Block paving",
+      "color": "#d3542f",
+      "letter": "C",
+      "description": "Modular paving concept. Inspect its evidence and repair assumptions.",
+      "pending": "Trial area, settlement review and operator maintenance acceptance",
+      "pattern": "block",
+      "unitRate": 320,
+      "initial": 5.76,
+      "annual": 0.126,
+      "renewal": 1.35,
+      "pvMaintenance": 1.570238503160038,
+      "pvRenewals": 1.5321836934271176,
+      "lifeCycle": 8.862422196587156,
+      "weeks": 12,
+      "evidencePct": 70,
+      "events": [
+        {
+          "year": 8,
+          "cost": 1.35,
+          "pv": 0.9137331387387275,
+          "closureDays": 3
+        },
+        {
+          "year": 16,
+          "cost": 1.35,
+          "pv": 0.61845055468839,
+          "closureDays": 3
+        }
+      ],
+      "closureDaysTotal": 6,
+      "curve": [
+        {
+          "year": 0,
+          "annual": 0,
+          "renewal": 0,
+          "discounted": 5.76,
+          "cumulative": 5.76
+        },
+        {
+          "year": 1,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.12,
+          "cumulative": 5.88
+        },
+        {
+          "year": 2,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.11428571428571428,
+          "cumulative": 5.994285714285714
+        },
+        {
+          "year": 3,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.10884353741496597,
+          "cumulative": 6.10312925170068
+        },
+        {
+          "year": 4,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.10366051182377711,
+          "cumulative": 6.206789763524457
+        },
+        {
+          "year": 5,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.09872429697502581,
+          "cumulative": 6.305514060499483
+        },
+        {
+          "year": 6,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.09402313997621506,
+          "cumulative": 6.399537200475698
+        },
+        {
+          "year": 7,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.08954584759639529,
+          "cumulative": 6.489083048072093
+        },
+        {
+          "year": 8,
+          "annual": 0.126,
+          "renewal": 1.35,
+          "discounted": 0.9990148983543421,
+          "cumulative": 7.488097946426436
+        },
+        {
+          "year": 9,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.08122072344344243,
+          "cumulative": 7.569318669869878
+        },
+        {
+          "year": 10,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.07735306994613565,
+          "cumulative": 7.646671739816013
+        },
+        {
+          "year": 11,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.07366959042489109,
+          "cumulative": 7.720341330240904
+        },
+        {
+          "year": 12,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.07016151469037246,
+          "cumulative": 7.790502844931277
+        },
+        {
+          "year": 13,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.0668204901813071,
+          "cumulative": 7.857323335112584
+        },
+        {
+          "year": 14,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.06363856207743533,
+          "cumulative": 7.92096189719002
+        },
+        {
+          "year": 15,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.060608154359462214,
+          "cumulative": 7.9815700515494825
+        },
+        {
+          "year": 16,
+          "annual": 0.126,
+          "renewal": 1.35,
+          "discounted": 0.6761726064593064,
+          "cumulative": 8.65774265800879
+        },
+        {
+          "year": 17,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.054973382638968,
+          "cumulative": 8.712716040647758
+        },
+        {
+          "year": 18,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.05235560251330286,
+          "cumulative": 8.76507164316106
+        },
+        {
+          "year": 19,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.04986247858409795,
+          "cumulative": 8.814934121745157
+        },
+        {
+          "year": 20,
+          "annual": 0.126,
+          "renewal": 0,
+          "discounted": 0.04748807484199805,
+          "cumulative": 8.862422196587156
+        }
+      ],
+      "gates": {
+        "budget": true,
+        "time": true,
+        "evidence": false
+      },
+      "eligible": false
+    }
+  ],
+  "cheapest": {
+    "id": "asphalt",
+    "materials": 155,
+    "labour": 36,
+    "plant": 55,
+    "prelims": 24,
+    "annualRate": 10,
+    "renewalRate": 110,
+    "renewalInterval": 6,
+    "closureDays": 6,
+    "mobilisation": 2,
+    "installation": 6,
+    "curing": 1,
+    "handover": 1,
+    "evidence": 8,
+    "name": "Heavy-duty asphalt",
+    "short": "Asphalt",
+    "color": "#087e8b",
+    "letter": "B",
+    "description": "Surface-course concept. Inspect its upkeep and delivery assumptions.",
+    "pending": "Trial area and operator maintenance acceptance",
+    "pattern": "aggregate",
+    "unitRate": 270,
+    "initial": 4.86,
+    "annual": 0.18,
+    "renewal": 1.98,
+    "pvMaintenance": 2.243197861657196,
+    "pvRenewals": 3.402775469969706,
+    "lifeCycle": 10.505973331626903,
+    "weeks": 10,
+    "evidencePct": 80,
+    "events": [
+      {
+        "year": 6,
+        "cost": 1.98,
+        "pv": 1.4775064853405222,
+        "closureDays": 6
+      },
+      {
+        "year": 12,
+        "cost": 1.98,
+        "pv": 1.1025380879915674,
+        "closureDays": 6
+      },
+      {
+        "year": 18,
+        "cost": 1.98,
+        "pv": 0.8227308966376163,
+        "closureDays": 6
+      }
+    ],
+    "closureDaysTotal": 18,
+    "curve": [
+      {
+        "year": 0,
+        "annual": 0,
+        "renewal": 0,
+        "discounted": 4.86,
+        "cumulative": 4.86
+      },
+      {
+        "year": 1,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.1714285714285714,
+        "cumulative": 5.031428571428572
+      },
+      {
+        "year": 2,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.16326530612244897,
+        "cumulative": 5.19469387755102
+      },
+      {
+        "year": 3,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.15549076773566567,
+        "cumulative": 5.350184645286687
+      },
+      {
+        "year": 4,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.1480864454625387,
+        "cumulative": 5.498271090749225
+      },
+      {
+        "year": 5,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.14103470996432257,
+        "cumulative": 5.639305800713547
+      },
+      {
+        "year": 6,
+        "annual": 0.18,
+        "renewal": 1.98,
+        "discounted": 1.611825256735115,
+        "cumulative": 7.251131057448663
+      },
+      {
+        "year": 7,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.12792263942342183,
+        "cumulative": 7.379053696872085
+      },
+      {
+        "year": 8,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.12183108516516365,
+        "cumulative": 7.500884782037248
+      },
+      {
+        "year": 9,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.11602960491920347,
+        "cumulative": 7.616914386956452
+      },
+      {
+        "year": 10,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.11050438563733664,
+        "cumulative": 7.727418772593789
+      },
+      {
+        "year": 11,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.1052422720355587,
+        "cumulative": 7.832661044629347
+      },
+      {
+        "year": 12,
+        "annual": 0.18,
+        "renewal": 1.98,
+        "discounted": 1.202768823263528,
+        "cumulative": 9.035429867892876
+      },
+      {
+        "year": 13,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.095457843116153,
+        "cumulative": 9.130887711009027
+      },
+      {
+        "year": 14,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.09091223153919333,
+        "cumulative": 9.221799942548222
+      },
+      {
+        "year": 15,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.08658307765637459,
+        "cumulative": 9.308383020204595
+      },
+      {
+        "year": 16,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.08246007395845201,
+        "cumulative": 9.39084309416305
+      },
+      {
+        "year": 17,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.07853340376995428,
+        "cumulative": 9.469376497933002
+      },
+      {
+        "year": 18,
+        "annual": 0.18,
+        "renewal": 1.98,
+        "discounted": 0.8975246145137633,
+        "cumulative": 10.366901112446765
+      },
+      {
+        "year": 19,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.07123211226299707,
+        "cumulative": 10.438133224709762
+      },
+      {
+        "year": 20,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.06784010691714007,
+        "cumulative": 10.505973331626903
+      }
+    ],
+    "gates": {
+      "budget": true,
+      "time": true,
+      "evidence": true
+    },
+    "eligible": true
+  },
+  "fastest": {
+    "id": "asphalt",
+    "materials": 155,
+    "labour": 36,
+    "plant": 55,
+    "prelims": 24,
+    "annualRate": 10,
+    "renewalRate": 110,
+    "renewalInterval": 6,
+    "closureDays": 6,
+    "mobilisation": 2,
+    "installation": 6,
+    "curing": 1,
+    "handover": 1,
+    "evidence": 8,
+    "name": "Heavy-duty asphalt",
+    "short": "Asphalt",
+    "color": "#087e8b",
+    "letter": "B",
+    "description": "Surface-course concept. Inspect its upkeep and delivery assumptions.",
+    "pending": "Trial area and operator maintenance acceptance",
+    "pattern": "aggregate",
+    "unitRate": 270,
+    "initial": 4.86,
+    "annual": 0.18,
+    "renewal": 1.98,
+    "pvMaintenance": 2.243197861657196,
+    "pvRenewals": 3.402775469969706,
+    "lifeCycle": 10.505973331626903,
+    "weeks": 10,
+    "evidencePct": 80,
+    "events": [
+      {
+        "year": 6,
+        "cost": 1.98,
+        "pv": 1.4775064853405222,
+        "closureDays": 6
+      },
+      {
+        "year": 12,
+        "cost": 1.98,
+        "pv": 1.1025380879915674,
+        "closureDays": 6
+      },
+      {
+        "year": 18,
+        "cost": 1.98,
+        "pv": 0.8227308966376163,
+        "closureDays": 6
+      }
+    ],
+    "closureDaysTotal": 18,
+    "curve": [
+      {
+        "year": 0,
+        "annual": 0,
+        "renewal": 0,
+        "discounted": 4.86,
+        "cumulative": 4.86
+      },
+      {
+        "year": 1,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.1714285714285714,
+        "cumulative": 5.031428571428572
+      },
+      {
+        "year": 2,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.16326530612244897,
+        "cumulative": 5.19469387755102
+      },
+      {
+        "year": 3,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.15549076773566567,
+        "cumulative": 5.350184645286687
+      },
+      {
+        "year": 4,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.1480864454625387,
+        "cumulative": 5.498271090749225
+      },
+      {
+        "year": 5,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.14103470996432257,
+        "cumulative": 5.639305800713547
+      },
+      {
+        "year": 6,
+        "annual": 0.18,
+        "renewal": 1.98,
+        "discounted": 1.611825256735115,
+        "cumulative": 7.251131057448663
+      },
+      {
+        "year": 7,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.12792263942342183,
+        "cumulative": 7.379053696872085
+      },
+      {
+        "year": 8,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.12183108516516365,
+        "cumulative": 7.500884782037248
+      },
+      {
+        "year": 9,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.11602960491920347,
+        "cumulative": 7.616914386956452
+      },
+      {
+        "year": 10,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.11050438563733664,
+        "cumulative": 7.727418772593789
+      },
+      {
+        "year": 11,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.1052422720355587,
+        "cumulative": 7.832661044629347
+      },
+      {
+        "year": 12,
+        "annual": 0.18,
+        "renewal": 1.98,
+        "discounted": 1.202768823263528,
+        "cumulative": 9.035429867892876
+      },
+      {
+        "year": 13,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.095457843116153,
+        "cumulative": 9.130887711009027
+      },
+      {
+        "year": 14,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.09091223153919333,
+        "cumulative": 9.221799942548222
+      },
+      {
+        "year": 15,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.08658307765637459,
+        "cumulative": 9.308383020204595
+      },
+      {
+        "year": 16,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.08246007395845201,
+        "cumulative": 9.39084309416305
+      },
+      {
+        "year": 17,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.07853340376995428,
+        "cumulative": 9.469376497933002
+      },
+      {
+        "year": 18,
+        "annual": 0.18,
+        "renewal": 1.98,
+        "discounted": 0.8975246145137633,
+        "cumulative": 10.366901112446765
+      },
+      {
+        "year": 19,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.07123211226299707,
+        "cumulative": 10.438133224709762
+      },
+      {
+        "year": 20,
+        "annual": 0.18,
+        "renewal": 0,
+        "discounted": 0.06784010691714007,
+        "cumulative": 10.505973331626903
+      }
+    ],
+    "gates": {
+      "budget": true,
+      "time": true,
+      "evidence": true
+    },
+    "eligible": true
+  },
+  "winner": {
+    "id": "concrete",
+    "materials": 210,
+    "labour": 77,
+    "plant": 40,
+    "prelims": 23,
+    "annualRate": 4.5,
+    "renewalRate": 65,
+    "renewalInterval": 12,
+    "closureDays": 4,
+    "mobilisation": 3,
+    "installation": 8,
+    "curing": 2,
+    "handover": 1,
+    "evidence": 9,
+    "name": "Rigid concrete",
+    "short": "Concrete",
+    "color": "#6651df",
+    "letter": "A",
+    "description": "Slab-based concept. Inspect its renewal and delivery assumptions.",
+    "pending": "Operator maintenance acceptance",
+    "pattern": "slab",
+    "unitRate": 350,
+    "initial": 6.3,
+    "annual": 0.081,
+    "renewal": 1.17,
+    "pvMaintenance": 1.0094390377457385,
+    "pvRenewals": 0.6514997792677443,
+    "lifeCycle": 7.960938817013482,
+    "weeks": 14,
+    "evidencePct": 90,
+    "events": [
+      {
+        "year": 12,
+        "cost": 1.17,
+        "pv": 0.6514997792677443,
+        "closureDays": 4
+      }
+    ],
+    "closureDaysTotal": 4,
+    "curve": [
+      {
+        "year": 0,
+        "annual": 0,
+        "renewal": 0,
+        "discounted": 6.3,
+        "cumulative": 6.3
+      },
+      {
+        "year": 1,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.07714285714285714,
+        "cumulative": 6.377142857142857
+      },
+      {
+        "year": 2,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.07346938775510205,
+        "cumulative": 6.450612244897959
+      },
+      {
+        "year": 3,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.06997084548104955,
+        "cumulative": 6.5205830903790085
+      },
+      {
+        "year": 4,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.06663890045814243,
+        "cumulative": 6.5872219908371505
+      },
+      {
+        "year": 5,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.06346561948394516,
+        "cumulative": 6.650687610321096
+      },
+      {
+        "year": 6,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.06044344712756682,
+        "cumulative": 6.711131057448663
+      },
+      {
+        "year": 7,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.05756518774053983,
+        "cumulative": 6.7686962451892025
+      },
+      {
+        "year": 8,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.05482398832432365,
+        "cumulative": 6.823520233513526
+      },
+      {
+        "year": 9,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.05221332221364157,
+        "cumulative": 6.875733555727168
+      },
+      {
+        "year": 10,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.04972697353680149,
+        "cumulative": 6.92546052926397
+      },
+      {
+        "year": 11,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.04735902241600142,
+        "cumulative": 6.9728195516799705
+      },
+      {
+        "year": 12,
+        "annual": 0.081,
+        "renewal": 1.17,
+        "discounted": 0.6966036101401266,
+        "cumulative": 7.669423161820097
+      },
+      {
+        "year": 13,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.04295602940226886,
+        "cumulative": 7.712379191222366
+      },
+      {
+        "year": 14,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.040910504192637004,
+        "cumulative": 7.7532896954150035
+      },
+      {
+        "year": 15,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.03896238494536857,
+        "cumulative": 7.792252080360371
+      },
+      {
+        "year": 16,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.0371070332813034,
+        "cumulative": 7.829359113641675
+      },
+      {
+        "year": 17,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.03534003169647943,
+        "cumulative": 7.864699145338155
+      },
+      {
+        "year": 18,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.033657173044266124,
+        "cumulative": 7.898356318382421
+      },
+      {
+        "year": 19,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.03205445051834868,
+        "cumulative": 7.930410768900769
+      },
+      {
+        "year": 20,
+        "annual": 0.081,
+        "renewal": 0,
+        "discounted": 0.030528048112713035,
+        "cumulative": 7.960938817013482
+      }
+    ],
+    "gates": {
+      "budget": true,
+      "time": true,
+      "evidence": true
+    },
+    "eligible": true
+  },
+  "ties": [
+    {
+      "id": "concrete",
+      "materials": 210,
+      "labour": 77,
+      "plant": 40,
+      "prelims": 23,
+      "annualRate": 4.5,
+      "renewalRate": 65,
+      "renewalInterval": 12,
+      "closureDays": 4,
+      "mobilisation": 3,
+      "installation": 8,
+      "curing": 2,
+      "handover": 1,
+      "evidence": 9,
+      "name": "Rigid concrete",
+      "short": "Concrete",
+      "color": "#6651df",
+      "letter": "A",
+      "description": "Slab-based concept. Inspect its renewal and delivery assumptions.",
+      "pending": "Operator maintenance acceptance",
+      "pattern": "slab",
+      "unitRate": 350,
+      "initial": 6.3,
+      "annual": 0.081,
+      "renewal": 1.17,
+      "pvMaintenance": 1.0094390377457385,
+      "pvRenewals": 0.6514997792677443,
+      "lifeCycle": 7.960938817013482,
+      "weeks": 14,
+      "evidencePct": 90,
+      "events": [
+        {
+          "year": 12,
+          "cost": 1.17,
+          "pv": 0.6514997792677443,
+          "closureDays": 4
+        }
+      ],
+      "closureDaysTotal": 4,
+      "curve": [
+        {
+          "year": 0,
+          "annual": 0,
+          "renewal": 0,
+          "discounted": 6.3,
+          "cumulative": 6.3
+        },
+        {
+          "year": 1,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.07714285714285714,
+          "cumulative": 6.377142857142857
+        },
+        {
+          "year": 2,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.07346938775510205,
+          "cumulative": 6.450612244897959
+        },
+        {
+          "year": 3,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.06997084548104955,
+          "cumulative": 6.5205830903790085
+        },
+        {
+          "year": 4,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.06663890045814243,
+          "cumulative": 6.5872219908371505
+        },
+        {
+          "year": 5,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.06346561948394516,
+          "cumulative": 6.650687610321096
+        },
+        {
+          "year": 6,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.06044344712756682,
+          "cumulative": 6.711131057448663
+        },
+        {
+          "year": 7,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.05756518774053983,
+          "cumulative": 6.7686962451892025
+        },
+        {
+          "year": 8,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.05482398832432365,
+          "cumulative": 6.823520233513526
+        },
+        {
+          "year": 9,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.05221332221364157,
+          "cumulative": 6.875733555727168
+        },
+        {
+          "year": 10,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.04972697353680149,
+          "cumulative": 6.92546052926397
+        },
+        {
+          "year": 11,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.04735902241600142,
+          "cumulative": 6.9728195516799705
+        },
+        {
+          "year": 12,
+          "annual": 0.081,
+          "renewal": 1.17,
+          "discounted": 0.6966036101401266,
+          "cumulative": 7.669423161820097
+        },
+        {
+          "year": 13,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.04295602940226886,
+          "cumulative": 7.712379191222366
+        },
+        {
+          "year": 14,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.040910504192637004,
+          "cumulative": 7.7532896954150035
+        },
+        {
+          "year": 15,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.03896238494536857,
+          "cumulative": 7.792252080360371
+        },
+        {
+          "year": 16,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.0371070332813034,
+          "cumulative": 7.829359113641675
+        },
+        {
+          "year": 17,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.03534003169647943,
+          "cumulative": 7.864699145338155
+        },
+        {
+          "year": 18,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.033657173044266124,
+          "cumulative": 7.898356318382421
+        },
+        {
+          "year": 19,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.03205445051834868,
+          "cumulative": 7.930410768900769
+        },
+        {
+          "year": 20,
+          "annual": 0.081,
+          "renewal": 0,
+          "discounted": 0.030528048112713035,
+          "cumulative": 7.960938817013482
+        }
+      ],
+      "gates": {
+        "budget": true,
+        "time": true,
+        "evidence": true
+      },
+      "eligible": true
+    }
+  ],
+  "saving": 2.5450345146134206,
+  "savingPct": 24.224642822497145
+}

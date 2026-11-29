@@ -1,0 +1,11 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const root = __dirname;
+let page = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+page = page.replace('<link rel="stylesheet" href="style.css">', '<style>\n' + fs.readFileSync(path.join(root, 'style.css'), 'utf8') + '\n</style>');
+for (const name of ['model.js', 'app.js']) page = page.replace('<script src="' + name + '"></script>', '<script>\n' + fs.readFileSync(path.join(root, name), 'utf8').replace(/<\/script/gi, '<\\/script') + '\n</script>');
+fs.mkdirSync(path.join(root, 'dist'), {recursive:true});
+fs.writeFileSync(path.join(root, 'dist/index.html'), page);
+const M = require('./model.js');
+fs.writeFileSync(path.join(root, 'default-results.json'), JSON.stringify(M.calculate(M.defaults), null, 2) + '\n');
+console.log(JSON.stringify({bytes:Buffer.byteLength(page), title:M.meta.title, optionResults:M.calculate(M.defaults).options.map(o=>({option:o.short,initial:o.initial,presentCost:o.lifeCycle,weeks:o.weeks,evidence:o.evidencePct})),winner:M.calculate(M.defaults).winner.id}));

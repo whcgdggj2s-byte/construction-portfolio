@@ -31,6 +31,7 @@ Use the matching URL when attaching a dashboard to a LinkedIn project. All proje
 | 23 | Abha Mountain Access Road — Four-KPI Route Monitor | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/23-abha-road-kpis/) |
 | 24 | Dammam Cold-storage Warehouse — Four-KPI Supply & Installation Desk | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/24-dammam-cold-storage-kpis/) |
 | 25 | Jazan School Campus — Four-KPI Opening Readiness | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/25-jazan-school-kpis/) |
+| 26 | Riyadh Logistics Park — Pavement Value Engineering Studio | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/26-riyadh-pavement-value-engineering/) |
 
 Projects 16–21 added on 28 November 2026. They include a dedicated overview, cost/quality/time context, editable scenarios, presentation mode, and CSV, brief and JSON exports. Chrome layout and presentation checks covered phone, tablet, laptop and desktop viewport sizes; they do not imply every physical device or browser was tested.
 

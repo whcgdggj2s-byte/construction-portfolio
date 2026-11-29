@@ -1,0 +1,83 @@
+const assert = require('node:assert/strict');
+const M = require('../model.js');
+let checks = 0;
+const equal = (a,b) => { assert.deepEqual(a,b); checks++; };
+const close = (a,b) => { assert.ok(Math.abs(a-b) < 1e-8, `${a} != ${b}`); checks++; };
+const rejects = fn => { assert.throws(fn); checks++; };
+const mutate = fn => { const s=M.clone(M.defaults);fn(s);return s; };
+const r=M.calculate(M.defaults);
+equal(r.winner.id,'concrete');
+equal(r.cheapest.id,'asphalt');
+equal(r.fastest.id,'asphalt');
+equal(r.options.map(o=>o.eligible),[true,true,false]);
+equal(r.options.map(o=>o.weeks),[14,10,12]);
+equal(r.options.map(o=>o.evidencePct),[90,80,70]);
+equal(r.options.map(o=>o.events.map(e=>e.year)),[[12],[6,12,18],[8,16]]);
+equal(r.options.map(o=>o.closureDaysTotal),[4,18,6]);
+// Independent annuity closed form, plus individually specified renewal payments.
+const annuity=(1-Math.pow(1.05,-20))/.05;
+close(r.options[0].initial,6.3);
+close(r.options[1].initial,4.86);
+close(r.options[2].initial,5.76);
+close(r.options[0].lifeCycle,6.3+.081*annuity+1.17/1.05**12);
+close(r.options[1].lifeCycle,4.86+.18*annuity+1.98/1.05**6+1.98/1.05**12+1.98/1.05**18);
+close(r.options[2].lifeCycle,5.76+.126*annuity+1.35/1.05**8+1.35/1.05**16);
+close(r.saving,2.545034514613421);
+close(r.savingPct,24.224642822497145);
+const zero=M.calculate(mutate(s=>s.settings.discountRate=0));
+zero.options.forEach((o,i)=>close(o.lifeCycle,[9.09,14.4,10.98][i]));
+equal(M.calculate(mutate(s=>s.settings.maxWeeks=11)).winner.id,'asphalt');
+equal(M.calculate(mutate(s=>s.settings.maxWeeks=9)).winner,null);
+equal(M.calculate(mutate(s=>s.settings.packageBudget=4)).winner,null);
+equal(M.calculate(mutate(s=>s.settings.minEvidence=100)).winner,null);
+equal(M.calculate(mutate(s=>s.settings.minEvidence=90)).options.map(o=>o.gates.evidence),[true,false,false]);
+equal(M.calculate(mutate(s=>s.settings.packageBudget=6.3)).options[0].gates.budget,true);
+equal(M.calculate(mutate(s=>s.settings.maxWeeks=14)).options[0].gates.time,true);
+equal(M.calculate(mutate(s=>s.settings.minEvidence=70)).options.map(o=>o.gates.evidence),[true,true,true]);
+const one=M.calculate(mutate(s=>s.settings.years=1));
+one.options.forEach(o=>{ equal(o.events.length,0);close(o.lifeCycle,o.initial+o.annual/1.05); });
+const six=M.calculate(mutate(s=>s.settings.years=6));
+equal(six.options[1].events.length,0);
+const seven=M.calculate(mutate(s=>s.settings.years=7));
+equal(seven.options[1].events.map(x=>x.year),[6]);
+const area=M.calculate(mutate(s=>s.settings.area=36000));
+area.options.forEach((o,i)=>{close(o.lifeCycle,r.options[i].lifeCycle*2);equal(o.weeks,r.options[i].weeks);equal(o.evidencePct,r.options[i].evidencePct);});
+const maintained=M.calculate(mutate(s=>s.settings.maintenanceFactor=150));
+maintained.options.forEach((o,i)=>{close(o.initial,r.options[i].initial);close(o.pvMaintenance,r.options[i].pvMaintenance*1.5);close(o.pvRenewals,r.options[i].pvRenewals*1.5);equal(o.weeks,r.options[i].weeks);});
+const noMaint=M.calculate(mutate(s=>s.settings.maintenanceFactor=0));
+noMaint.options.forEach(o=>{close(o.lifeCycle,o.initial);close(o.pvMaintenance,0);close(o.pvRenewals,0);});
+equal(noMaint.winner.id,'asphalt');
+const tied=M.calculate(mutate(s=>{s.options.forEach(o=>{for(const k of ['materials','labour','plant','prelims','annualRate','renewalRate'])o[k]=0;o.evidence=10;});}));
+equal(tied.ties.length,3);equal(tied.savingPct,null);close(tied.winner.lifeCycle,0);
+for (const path of ['area','packageBudget','years','discountRate','maxWeeks','minEvidence','maintenanceFactor']) {
+  rejects(()=>M.calculate(mutate(s=>s.settings[path]=-1)));
+  rejects(()=>M.calculate(mutate(s=>s.settings[path]=Infinity)));
+  rejects(()=>M.calculate(mutate(s=>s.settings[path]=NaN)));
+  rejects(()=>M.calculate(mutate(s=>s.settings[path]='5')));
+}
+for(const key of ['materials','labour','plant','prelims','annualRate','renewalRate','renewalInterval','closureDays','mobilisation','installation','curing','handover','evidence']){
+  rejects(()=>M.calculate(mutate(s=>s.options[0][key]=-1)));
+  rejects(()=>M.calculate(mutate(s=>s.options[0][key]=Infinity)));
+}
+rejects(()=>M.calculate(mutate(s=>s.project=25)));
+rejects(()=>M.calculate(mutate(s=>s.schema='other')));
+rejects(()=>M.calculate(mutate(s=>s.settings.extra=1)));
+rejects(()=>M.calculate(mutate(s=>s.options.reverse())));
+rejects(()=>M.calculate(mutate(s=>s.options.pop())));
+rejects(()=>M.calculate(mutate(s=>s.options[0].evidence=11)));
+rejects(()=>M.calculate(mutate(s=>s.options[0].evidence=8.5)));
+rejects(()=>M.calculate(mutate(s=>s.settings.years=20.5)));
+rejects(()=>M.calculate(mutate(s=>s.settings.area=0)));
+rejects(()=>M.calculate(mutate(s=>s.settings.packageBudget=0)));
+rejects(()=>M.calculate(mutate(s=>{for(const k of ['mobilisation','installation','curing','handover'])s.options[0][k]=0;})));
+equal(JSON.parse(JSON.stringify(M.defaults)),M.defaults);
+equal(M.validate(JSON.parse(JSON.stringify(M.defaults))),true);
+const csv=M.toCSV(M.defaults), lines=csv.split('\r\n');
+lines.forEach(line=>equal((line.match(/"(?:[^"]|"")*"/g)||[]).length,9));
+const brief=M.brief(M.defaults);
+for(const text of ['PROJECT OVERVIEW','SCENARIO','OPTIONS','DECISION','REVIEW BEFORE COMMITMENT','COST METHOD','fictional']){assert.ok(brief.includes(text));checks++;}
+const before=JSON.stringify(M.defaults);M.calculate(M.defaults);M.sensitivity(M.defaults);M.toCSV(M.defaults);M.brief(M.defaults);equal(JSON.stringify(M.defaults),before);
+M.sensitivity(M.defaults).forEach((item,i)=>equal(item.rate,[0,5,10][i]));
+const years=[1,5,6,7,12,20,40], rates=[0,5,15];
+for(const y of years)for(const d of rates){const test=M.calculate(mutate(s=>{s.settings.years=y;s.settings.discountRate=d;}));test.options.forEach(o=>{equal(o.curve.length,y+1);close(o.curve.at(-1).cumulative,o.lifeCycle);assert.ok(o.events.every(e=>e.year<y));checks++;assert.ok(o.curve.every((p,i)=>i===0||p.cumulative>=o.curve[i-1].cumulative));checks++;});}
+console.log(JSON.stringify({checks,passed:true,scope:'Independent cost arithmetic; screening boundaries; zero cost and rate; horizon events; scenario scaling; input validation; export structure; non-mutation'}));
