@@ -1,6 +1,6 @@
 # Portfolio reliability and recovery
 
-The portfolio contains 21 fictional construction-management dashboards. Keep the username `whcgdggj2s-byte`, repository `construction-portfolio`, and existing project folders unchanged to preserve GitHub Pages addresses. Full URLs are in LINKEDIN_LINKS.md.
+The portfolio contains 25 fictional construction-management dashboards. Keep the username `whcgdggj2s-byte`, repository `construction-portfolio`, and existing project folders unchanged to preserve GitHub Pages addresses. Full URLs are in LINKEDIN_LINKS.md.
 
 ## Recovery copies
 
@@ -18,7 +18,7 @@ Restore the website files at their original paths on `main`, with Pages publishi
 
 ## Integrity checks
 
-`.github/workflows/portfolio-reliability.yml` checks the portfolio index, 21 dashboard pages and their preview assets: 44 files in total. Each check requires HTTP 200, the expected MIME type and an exact Git blob content hash. Intentional edits must also update the corresponding expected hash.
+`.github/workflows/portfolio-reliability.yml` checks the portfolio index, 25 dashboard pages and their preview assets: 52 files in total. Each check requires HTTP 200, the expected MIME type and an exact Git blob content hash. Intentional edits must also update the corresponding expected hash.
 
 The checker runs daily at 02:17 UTC (05:17 Saudi Arabia time), on relevant main-branch changes and when started manually. A push check can precede the Pages deployment; if an intentional update is still publishing, wait for Pages to finish and rerun the failed check. It reports errors; it does not automatically restore files. Notification delivery depends on GitHub account settings.
 
@@ -30,3 +30,7 @@ The checker runs daily at 02:17 UTC (05:17 Saudi Arabia time), on relevant main-
 ## Visual redesign — 29 November 2026
 
 The updated 21-project recovery package contains the six distinct dashboard designs, shared chart helpers, individual view files and themes, and the source of the preceding design. Input schemas, calculations, example data and public paths remain unchanged. Scenario JSON from the preceding design remains compatible.
+
+## Four additional KPI dashboards · 29 November 2026
+
+The earlier 21-project archive remains its historical checkpoint. `downloads/Sultan_Four_KPI_Dashboards_22-25.zip` adds the four self-contained new dashboards, their previews, editable source, model tests and checksums. Keep both recovery packages, or clone the latest repository for all 25 published pages. Download JSON inside each dashboard to preserve browser-only scenario changes.

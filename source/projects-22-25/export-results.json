@@ -1,0 +1,30 @@
+[
+  {
+    "id": 22,
+    "json_matches_default": true,
+    "csv_columns": 9,
+    "csv_rows": 14,
+    "brief_sections": true
+  },
+  {
+    "id": 23,
+    "json_matches_default": true,
+    "csv_columns": 11,
+    "csv_rows": 14,
+    "brief_sections": true
+  },
+  {
+    "id": 24,
+    "json_matches_default": true,
+    "csv_columns": 9,
+    "csv_rows": 14,
+    "brief_sections": true
+  },
+  {
+    "id": 25,
+    "json_matches_default": true,
+    "csv_columns": 10,
+    "csv_rows": 16,
+    "brief_sections": true
+  }
+]
