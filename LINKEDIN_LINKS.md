@@ -37,6 +37,12 @@ Use the matching URL when attaching a dashboard to a LinkedIn project. All proje
 | 29 | Jeddah Waterfront — Piling Rig Rent or Buy | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/29-jeddah-piling-rig/) |
 | 30 | Riyadh Rail Viaduct — Precast Girder Sequencing | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/30-riyadh-viaduct/) |
 | 31 | Al Khobar Data Centre — Commissioning & Handover Review | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/31-khobar-commissioning/) |
+| 32 | Dammam Power Corridor — Underground Cable KPI Dashboard | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/32-dammam-cable-kpis/) |
+| 33 | Jeddah Sports Arena — Rebar Cutting & Waste Planner | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/33-jeddah-rebar-cutting/) |
+| 34 | Riyadh Airport Apron — Critical Path & Delay Analysis | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/34-riyadh-apron-schedule/) |
+| 35 | Yanbu Industrial Campus — Solar Carport Investment Review | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/35-yanbu-solar-carports/) |
+
+Projects 32–35 cover underground cable progress, rebar cutting, the critical path and solar carports.
 
 Projects 27–31 cover substation performance, earthworks, piling equipment, girder deliveries and commissioning.
 

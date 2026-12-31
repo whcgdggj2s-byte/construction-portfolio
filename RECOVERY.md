@@ -1,14 +1,16 @@
 # Portfolio reliability and recovery
 
-The portfolio contains 31 fictional construction-management dashboards. Keep the username `whcgdggj2s-byte`, repository `construction-portfolio`, and existing project folders unchanged to preserve GitHub Pages addresses. Full URLs are in LINKEDIN_LINKS.md.
+The portfolio contains 35 fictional construction-management dashboards. Keep the username `whcgdggj2s-byte`, repository `construction-portfolio`, and existing project folders unchanged to preserve GitHub Pages addresses. Full URLs are in LINKEDIN_LINKS.md.
 
-## Active backup · 31 December 2026
+## Active backup · 1 January 2027
 
 The independent public copy is at https://sultan-civil-portfolio.kindheartedolive2.chatgpt.site/
 
-Both hosts use the same path under the portfolio root. If GitHub Pages is unavailable, replace the leading `https://whcgdggj2s-byte.github.io/construction-portfolio/` with `https://sultan-civil-portfolio.kindheartedolive2.chatgpt.site/` and keep the rest of the address unchanged. The backup serves the portfolio directory, all 31 dashboards and their preview files. It has its own publication history. Refresh the backup after intentional primary changes.
+Both hosts use the same path under the portfolio root. If GitHub Pages is unavailable, replace the leading `https://whcgdggj2s-byte.github.io/construction-portfolio/` with `https://sultan-civil-portfolio.kindheartedolive2.chatgpt.site/` and keep the rest of the address unchanged. The backup serves the portfolio directory, all 35 dashboards and their preview files. It has its own publication history. Refresh the backup after intentional primary changes.
 
 When GitHub Pages serves this site's `404.html` for a known project address, the browser opens the matching dashboard on the backup host. This applies to the folder with or without the final slash and to its explicit `index.html`. Other addresses offer a choice of directories. The page does not send query parameters or fragments. This requires a working GitHub Pages domain and JavaScript. An outage of GitHub Pages itself requires the separate backup link. A preview crawler can still receive HTTP 404.
+
+The `recovery/verified-35-projects-2027-01-01` branch preserves the 35-project version. Projects 32–35 each have an HTML page and a preview. Test a restored copy with `node source/projects-32-35/test.cjs .` at the site root. Use the project export menu to keep any changes to the fictional inputs.
 
 The `recovery/verified-31-projects-2026-12-31` branch preserves the 31-project version. Each new project has a self-contained HTML page and a LinkedIn thumbnail. In projects 27–31 use **Export → Save scenario** to save browser edits. Use **Restore scenario** on the matching page to reload them. The project files contain the initial fictional scenarios.
 
@@ -32,7 +34,7 @@ Restore the website files at their original paths on `main`, with Pages publishi
 
 ## Integrity checks
 
-`.github/workflows/portfolio-reliability.yml` checks the portfolio index, 31 dashboard pages and their preview assets for a total of 64 files. Each check requires HTTP 200, the expected MIME type and an exact Git blob content hash. It also compares the 32 public folder URLs to the respective index files. A separate job opens the backup homepage and 31 project URLs and checks for a successful HTML response with the intended title. Intentional edits must also update the corresponding expected hash. If a title changes, update the backup check after refreshing the backup.
+`.github/workflows/portfolio-reliability.yml` checks the portfolio index, 35 dashboard pages and their preview assets for a total of 72 files. Each check requires HTTP 200, the expected MIME type and an exact Git blob content hash. It also compares the 36 public folder URLs to the respective index files. A separate job opens the backup homepage and 35 project URLs and checks for a successful HTML response with the intended title. Intentional edits must also update the corresponding expected hash. If a title changes, update the backup check after refreshing the backup.
 
 The checker runs daily at 02:17 UTC (05:17 Saudi Arabia time), on relevant main-branch changes and when started manually. Push checks allow one minute for Pages to publish. If the release takes longer, wait for it to finish and rerun any failed checks. It reports errors; it does not automatically restore files. Notification delivery depends on GitHub account settings. Scheduled runs may start late. GitHub disables scheduled workflows in public repositories after 60 days without repository activity. If needed, enable the workflow from the Actions tab. This affects monitoring separately from hosting.
 
