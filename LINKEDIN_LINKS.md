@@ -32,6 +32,13 @@ Use the matching URL when attaching a dashboard to a LinkedIn project. All proje
 | 24 | Dammam Cold-storage Warehouse — Four-KPI Supply & Installation Desk | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/24-dammam-cold-storage-kpis/) |
 | 25 | Jazan School Campus — Four-KPI Opening Readiness | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/25-jazan-school-kpis/) |
 | 26 | Riyadh Logistics Park — Pavement Value Engineering Studio | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/26-riyadh-pavement-value-engineering/) |
+| 27 | Jubail Power Substation — Civil & Electrical KPI Dashboard | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/27-jubail-substation-kpis/) |
+| 28 | Madinah Rail Depot — Earthworks & Haulage Planner | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/28-madinah-earthworks/) |
+| 29 | Jeddah Waterfront — Piling Rig Rent or Buy | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/29-jeddah-piling-rig/) |
+| 30 | Riyadh Rail Viaduct — Precast Girder Sequencing | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/30-riyadh-viaduct/) |
+| 31 | Al Khobar Data Centre — Commissioning & Handover Review | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/31-khobar-commissioning/) |
+
+Projects 27–31 cover substation performance, earthworks, piling equipment, girder deliveries and commissioning.
 
 Projects 16–21 added on 28 November 2026. They include a dedicated overview, cost/quality/time context, editable scenarios, presentation mode, and CSV, brief and JSON exports. Chrome layout and presentation checks covered phone, tablet, laptop and desktop viewport sizes; they do not imply every physical device or browser was tested.
 

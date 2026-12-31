@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jubail Power Substation | Civil &amp; Electrical KPI Dashboard</title>
+<meta name="description" content="Track action closeout, costs, inspections and installation progress across civil and electrical works. Interactive SAR 240M construction simulation by Sultan Mohsen Alwajeeh. All data is fictional.">
+<link rel="canonical" href="https://whcgdggj2s-byte.github.io/construction-portfolio/projects/27-jubail-substation-kpis/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jubail Power Substation | Civil &amp; Electrical KPI Dashboard">
+<meta property="og:description" content="Track action closeout, costs, inspections and installation progress across civil and electrical works. Interactive SAR 240M construction simulation by Sultan Mohsen Alwajeeh. All data is fictional.">
+<meta property="og:url" content="https://whcgdggj2s-byte.github.io/construction-portfolio/projects/27-jubail-substation-kpis/">
+<meta property="og:image" content="https://whcgdggj2s-byte.github.io/construction-portfolio/projects/27-jubail-substation-kpis/preview.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jubail Power Substation · simulated dashboard overview">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://whcgdggj2s-byte.github.io/construction-portfolio/projects/27-jubail-substation-kpis/preview.png">
+<meta name="theme-color" content="#f2f6f9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23133450'/%3E%3Cpath transform='translate(4,4)' d='M3 29h26M10 29l5-26h2l5 26M9 9h14l-7-6-7 6zM6 16h20l-5-5m-10 0-5 5M5 19v-3m22 3v-3M12 18l8 9m0-9-8 9' stroke='white' fill='none' stroke-width='1.8'/%3E%3C/svg%3E">
+<style>*{box-sizing:border-box}
+:root{--bg:#f1f5f8;--panel:#fff;--ink:#102e43;--muted:#546c7b;--line:#dbe4ea;--grid:#e6edf1;--accent:#11749b;--second:#209b83;--gray:#8ba8bb;--amber:#cb842d;--purple:#7460ae;--deep:#124762;--ok:#106e5c;--bad:#a34729;--soft:#e6f1f6;--on:#fff;--r:12px;--gap:18px;font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.45;color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums}
+body{margin:0;background:var(--bg);color:var(--ink);min-height:100vh}
+.p28{--bg:#f0f5f4;--ink:#113d40;--muted:#4c696c;--line:#d3e3df;--grid:#e4eeec;--accent:#148275;--second:#4088b5;--gray:#8daeb1;--amber:#cb8329;--deep:#11534e;--soft:#e1f0ed;--r:9px}
+.p29{color-scheme:dark;--bg:#0e1628;--panel:#17243a;--ink:#edf2ff;--muted:#b0bed6;--line:#31415e;--grid:#314361;--accent:#b0b5ff;--second:#48dcc3;--gray:#7297c6;--amber:#f5b776;--purple:#82aeff;--deep:#a8afff;--on:#101d35;--ok:#5fe7c8;--bad:#ffc290;--soft:#233450;--r:13px}
+.p30{--bg:#f2f5f9;--ink:#192f48;--muted:#516880;--line:#d8e1ee;--grid:#e4eaf3;--accent:#255d9a;--second:#12a49b;--gray:#86b5cc;--amber:#cd7838;--deep:#173d62;--soft:#e2ebf6;--r:8px}
+.p31{--bg:#f4f6fa;--ink:#172a49;--muted:#55667f;--line:#dbe2ee;--grid:#e9eef5;--accent:#315eca;--second:#26a594;--gray:#becde1;--amber:#d98a43;--deep:#234cb0;--soft:#e4edff;--r:8px}
+[hidden]{display:none!important}h1,h2,h3,p,dl,dd{margin:0}button,select,summary,input{font:inherit;color:inherit}a{color:inherit}button,select,summary{cursor:pointer}button{background:transparent;border:none}button:disabled{opacity:.4;cursor:default}button,summary,select,input{touch-action:manipulation}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}button:hover:not(:disabled),summary:hover{filter:brightness(.94)}a:hover{text-decoration:underline}#main:focus{outline:0}
+.app{width:min(100%,1380px);margin:auto;padding:0 clamp(20px,3.5vw,54px)}
+.skip{position:absolute;top:-80px;left:5%;z-index:4;padding:14px;background:var(--panel)}.skip:focus{top:8px}
+header,.mast,.actions,.navrow,.scenario,nav,.legend,.label,.barhead,.chartfoot,.editintro,.savebar,footer,#pbar,.paneltitle{display:flex;align-items:center}
+header,.navrow,.barhead,.chartfoot,.editintro,.savebar,.paneltitle,footer{justify-content:space-between}
+header{gap:18px;padding:28px 0 22px}header h1{font-size:clamp(1.65rem,2.5vw,2.24rem);line-height:1.16;font-weight:735;letter-spacing:-.032em}
+.mast{gap:17px;align-items:flex-start}
+.logo{display:grid;place-items:center;color:var(--on);background:var(--deep);height:55px;width:55px;border-radius:13px;flex:none;text-decoration:none}
+.logo svg{width:35px;height:35px}
+.supline,.cap{font-size:.79rem;letter-spacing:.095em;font-weight:720;text-transform:uppercase;color:var(--accent)}
+.supline{margin:0 0 5px}.sub{color:var(--muted);font-size:.96rem;line-height:1.45;margin-top:7px}
+.sub b{font-weight:580;color:var(--ink)}.sub i{font-style:normal;margin:0 9px;color:var(--gray)}
+.actions{gap:10px;position:relative}.primary,.secondary,#export>summary,#pbar button{display:inline-flex;justify-content:center;align-items:center;gap:8px;font-size:.9rem;font-weight:620;border-radius:7px;padding:11px 16px;min-height:42px;white-space:nowrap;line-height:1.2}
+.primary{background:var(--deep);color:var(--on);border:1px solid var(--deep)}
+.secondary,#export>summary,#pbar button{background:var(--panel);border:1px solid var(--line)}
+.actions svg{width:18px;height:18px}#export{position:relative}#export>summary{list-style:none}
+#export>summary::-webkit-details-marker{display:none}#export>div{position:absolute;top:calc(100% + 7px);right:0;z-index:10;background:var(--panel);box-shadow:0 10px 40px #00112223;border:1px solid var(--line);border-radius:10px;padding:6px;width:204px}
+#export button{display:block;text-align:left;padding:11px 12px;font-size:.94rem;width:100%;border-radius:5px}#export button:hover{background:var(--soft)}
+.navrow{border-bottom:1px solid var(--line);margin-bottom:22px;gap:16px}
+nav{gap:clamp(16px,2.5vw,34px);position:relative;max-width:100%;overflow:auto;scrollbar-width:thin}
+nav button{flex:none;white-space:nowrap;color:var(--muted);border-bottom:3px solid transparent;padding:16px 0 14px;font-size:.94rem;font-weight:600}nav button[aria-current]{color:var(--accent);border-color:var(--accent)}nav button:focus-visible{outline-offset:-3px}nav button:hover{color:var(--accent)}
+.scenario{gap:10px;padding-bottom:8px;font-size:.875rem;font-weight:570}.scenario>label{color:var(--muted)}
+.selectbox{display:inline-flex;align-items:center;position:relative}.selectbox:after{content:"";position:absolute;right:15px;width:7px;height:7px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg);top:13px;pointer-events:none}
+select{border:1px solid var(--line);border-radius:7px;appearance:none;padding:8px 36px 8px 12px;line-height:1.3;font-size:.91rem;max-width:100%;background:var(--panel);font-weight:620}
+#edited{color:var(--muted);font-size:.8rem}#reset{font-size:.875rem;padding:5px 0;color:var(--accent);font-weight:620}
+#main{display:grid;gap:var(--gap);grid-template-columns:minmax(0,1fr)}
+h2{font-size:1.14rem;font-weight:690;line-height:1.3;letter-spacing:-.016em}
+.split,.measures,.strip,.basis,.signal-list,.groups,.two{display:grid;gap:var(--gap);grid-template-columns:repeat(2,minmax(0,1fr))}
+.measures,.signal-list{grid-template-columns:repeat(4,minmax(0,1fr))}
+.split.wide{grid-template-columns:1.14fr 1fr}.split.earth{grid-template-columns:1.48fr 1fr}.split.economics{grid-template-columns:.76fr 1.44fr}
+.split.rail{grid-template-columns:1.9fr 1fr}.split.quality-chart{grid-template-columns:1.26fr 1fr}
+.panel,.records,.strip,.groups fieldset{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);min-width:0}
+.panel{padding:clamp(17px,1.7vw,25px);display:flex;flex-direction:column;gap:16px;box-shadow:0 2px 4px #1e304304}
+.paneltitle{gap:10px;flex-wrap:wrap;align-items:flex-start}.paneltitle p,.note,.metric small,.barhead span,.chartfoot,.field small,footer,.measure small,.editintro p,.savebar span,.signal-list p,.approach{color:var(--muted);font-size:.9rem;line-height:1.45}
+.paneltitle p{margin-top:5px}.barhead,.chartfoot{gap:8px;flex-wrap:wrap}.chartfoot{border-top:1px solid var(--line);padding-top:13px;margin-top:auto}.chartfoot b,.barhead b{font-weight:650}
+.pos{color:var(--ok);font-weight:620}.neg{color:var(--bad)!important;font-weight:620}
+.measures{gap:14px}.measure{position:relative;gap:0;padding:19px 20px;overflow:hidden}
+.measure:before{content:"";height:4px;width:44px;background:var(--measure);position:absolute;top:0;left:20px}
+.tag{display:inline-block;padding:4px 9px;border-radius:5px;font-size:.8rem!important;line-height:1.28;font-weight:650}
+.tag.good{color:var(--ok);background:#e3f6ef}.tag.bad{color:var(--bad);background:#fcf0e7}
+.measure p{font-size:.91rem;color:var(--muted);margin:13px 0 4px}.measure strong{font-size:clamp(1.55rem,2.3vw,2.22rem);font-weight:720;line-height:1.25;letter-spacing:-.035em}
+.measure .target{font-size:.875rem;font-weight:600;margin:0 0 5px}.measure small{font-size:.875rem}.measure .track{margin:13px 0}
+.track{height:8px;border-radius:5px;background:var(--grid);position:relative}.track div{height:100%;border-radius:inherit}.track b{position:absolute;top:-4px;height:16px;width:2px;background:var(--ink);border-radius:1px;margin-left:-1px}
+.chart{display:block;width:100%;height:auto;overflow:visible;font-family:inherit}.panel>.chart{margin:auto 0;max-height:295px}.legend{gap:9px 17px;flex-wrap:wrap}
+.label{gap:7px;font-size:.875rem;color:var(--muted);line-height:1.4}.label i{width:10px;height:10px;border-radius:3px;flex-shrink:0}
+.ring{display:flex;align-items:center;gap:clamp(14px,1.55vw,24px);margin:auto 0}
+.ring .chart{max-width:44%;width:210px;flex:none}.keylist{flex:1;min-width:0;display:grid;gap:0}
+.keylist>div{padding:10px 0;display:grid;grid-template-columns:minmax(0,1fr) auto 50px;align-items:center;gap:10px;border-bottom:1px solid var(--line)}.keylist>div:last-child{border:0}.keylist b,.keylist small{font-size:.89rem;text-align:right}.keylist small{font-size:.81rem;color:var(--muted)}.keylist .label{color:var(--ink)}
+.strip{grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:0;padding:20px 0}
+.metric{display:flex;flex-direction:column;gap:5px;min-width:0;padding:0 clamp(14px,1.65vw,24px);overflow-wrap:anywhere}
+.strip .metric+.metric,.two .metric+.metric{border-left:1px solid var(--line)}.metric>span{font-size:.9rem;color:var(--muted);font-weight:600}.metric strong{display:block;letter-spacing:-.026em;font-size:clamp(1.3rem,1.8vw,1.62rem);line-height:1.36;font-weight:710}.metric small{font-size:.855rem}
+.bars{display:grid;gap:17px;margin:auto 0}.bars .track{height:11px;margin-top:7px;border-radius:3px}
+.callout{padding:15px 20px;color:var(--ink);background:var(--soft);border-radius:7px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;border-left:4px solid var(--second)}
+.callout.warn{border-color:var(--amber)}.callout span{font-size:.935rem;color:var(--muted)}
+.brief{padding:23px 2px 8px;border-top:1px solid var(--line);display:grid;gap:26px;grid-template-columns:1fr 1.8fr;margin-top:6px}.brief h2{margin-top:9px;font-size:clamp(1.2rem,1.77vw,1.48rem);max-width:30ch}.brief div+div,.prose{color:var(--muted);line-height:1.63;font-size:1rem}.brief p+p{margin-top:9px}
+footer{margin:24px 0 0;gap:10px;padding:16px 0 24px;border-top:1px solid var(--line);flex-wrap:wrap;font-size:.84rem}
+footer b{color:var(--ink)}footer a{text-decoration:none;font-weight:620;color:var(--accent)}
+.focus,.hero-num{font-size:2.65rem;color:var(--accent);letter-spacing:-.035em;line-height:1.2;font-weight:750}
+.focus div,.hero-num span{font-size:1rem;letter-spacing:0;color:var(--muted);font-weight:550}
+.two{border-top:1px solid var(--line);padding-top:17px;margin-top:6px;gap:0}.two .metric:first-child{padding-left:0}
+.routecard .metric strong{font-size:1.8rem}.routecard{gap:18px}.p28 .legend{justify-content:center}
+.p29 .verdict{background:linear-gradient(117deg,#1d2c49 0%,#1a2841 100%);padding:26px;gap:10px}
+.verdict h2{font-size:clamp(1.8rem,2.6vw,2.6rem);margin-top:2px}.verdict>strong{font-size:clamp(1.55rem,2.48vw,2.3rem);line-height:1.2;font-weight:680;color:var(--second);letter-spacing:-.025em}
+.verdict .reason{font-size:.92rem;color:var(--muted);margin-bottom:10px}.scrub{padding-top:14px;margin-top:auto;border-top:1px solid var(--line)}
+.scrub>div{display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:.9rem;font-weight:560}
+.scrub input{display:block;accent-color:var(--accent);padding:0;width:100%;margin:6px 0;height:23px;cursor:pointer}.scrub output{font-size:1rem;font-weight:700;color:var(--accent)}.scrub small{font-size:.8rem;color:var(--muted)}
+.schedule{background:none;border:none;padding:0;gap:14px}.schedule .metric{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
+.week-detail{background:#173754;color:#fff;border-color:#173754;--muted:#c3d6e5;--line:#375875;--grid:#325473;gap:9px}.week-detail .cap{color:#98dcda}.week-detail h2{font-size:1.45rem}.week-count{color:#d6e6f1;font-size:1rem}.week-count strong{color:white;font-size:2rem}dl{margin-top:5px}dl div{padding:9px 0;display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);font-size:.92rem}dt{color:var(--muted)}dd{font-weight:650}
+.quality .metric strong{color:var(--deep)}.checks,.gantt{display:grid;gap:14px;margin:auto 0}.checks>div,.gantt>div{display:grid;align-items:center;grid-template-columns:140px minmax(50px,1fr) 55px;gap:12px;font-size:.9rem}.checks>div>b,.gantt>div>b{font-size:.875rem;text-align:right}
+.stack,.lane{display:flex;position:relative;height:16px;background:var(--grid);border-radius:3px}.stack{overflow:hidden}.lane>b,.lane>i{position:absolute;height:100%;border-radius:2px}.lane>i{height:calc(100% + 8px);top:-4px;border-left:2px dashed var(--amber)}.gantt{gap:12px}.gantt .lane{height:20px}.checks+.legend{border-top:1px solid var(--line);padding-top:16px}
+.records{overflow:hidden}.records summary{padding:16px 21px;font-size:1rem;font-weight:650}.records summary small{margin-left:14px;font-size:.84rem;color:var(--muted);font-weight:500}.tablebox{overflow:auto;max-height:70vh}
+table{width:100%;border-collapse:separate;border-spacing:0;white-space:nowrap;text-align:right;font-size:.9rem}th,td{padding:13px 18px;border-top:1px solid var(--line)}th:first-child{text-align:left}th{font-weight:610}thead th{background:var(--soft);color:var(--ink);position:sticky;top:0;z-index:1}tbody tr:hover{background:var(--soft)}
+.groups{grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));margin-top:20px}.groups fieldset{margin:0;padding:16px 20px 20px}legend{font-size:1rem;padding:0 8px;font-weight:670}.field{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.925rem}.field small{display:block;font-size:.82rem}.field:last-child{border:none}.field input{font-size:1rem;font-weight:610;text-align:right;background:var(--bg);border:1px solid var(--line);width:109px;padding:9px 7px;border-radius:6px}.savebar,.editintro{gap:15px;flex-wrap:wrap}.editintro p{margin-top:6px}.savebar{margin-top:18px}.savebar span{max-width:67%}
+#notice{position:fixed;z-index:60;right:24px;bottom:24px;background:var(--ink);color:var(--bg);padding:15px 20px;border-radius:8px;max-width:min(90vw,380px);box-shadow:0 4px 18px #17273714}
+#pbar{position:fixed;bottom:0;left:0;right:0;background:var(--panel);padding:10px 5%;gap:16px;justify-content:center;z-index:20;border-top:1px solid var(--line)}
+#pbar span{font-size:.9rem;text-align:center;font-weight:630;min-width:200px}#pbar #next{background:var(--deep);color:var(--on)}.present .app{padding-bottom:83px}.present #notice{bottom:90px}.present .actions,.present footer,.present nav{display:none}.present .scenario{margin-left:auto}.present header{padding:18px 0 5px}.present .navrow{margin-bottom:16px}
+
+@media(max-width:1210px){
+ .app{padding:0 26px}.keylist>div{grid-template-columns:1fr auto;gap:4px}.keylist small{grid-column:2}.keylist .label{grid-row:span 2}.keylist>div{padding:6px 0}.ring{gap:12px}.ring .chart{max-width:43%}
+ .scenario>label{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}.paneltitle{gap:8px}.legend{gap:7px 12px}.measures,.schedule{gap:10px}.measure{padding:17px 15px}.navrow{gap:10px}.metric strong{font-size:1.35rem}
+}
+@media(max-width:1010px){
+ :root{--gap:14px}.app{padding:0 22px}.split.wide,.split.earth,.split.quality-chart{grid-template-columns:1fr 1fr}.split.rail,.split.economics{grid-template-columns:1.35fr 1fr}.split.economics{grid-template-columns:1fr 1.4fr}
+ .ring{flex-wrap:wrap;justify-content:center}.ring .chart{max-width:100%;width:177px}.keylist{min-width:200px}.keylist>div{grid-template-columns:1fr auto 48px}.keylist .label{grid-row:auto}.keylist small{grid-column:auto}
+ .panel>.chart{max-height:275px}.measures,.signal-list{grid-template-columns:repeat(2,minmax(0,1fr))}.measure p{margin-top:9px}.strip{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}.strip .metric:nth-child(3){border-left:0}.schedule{gap:10px}.schedule .metric:nth-child(3){border-left:1px solid var(--line)}
+ .scenario{flex-wrap:wrap}.navrow{flex-wrap:wrap-reverse;gap:0}.scenario:has(#reset:not([hidden])){flex-basis:100%}
+ .mast{gap:12px}.logo{height:46px;width:46px}.logo svg{width:30px;height:30px}.sub i{margin:0 4px}.checks>div,.gantt>div{grid-template-columns:121px minmax(50px,1fr) 47px;gap:7px}
+ .brief{grid-template-columns:1fr 1.45fr;gap:20px}.p29 .verdict{padding:19px}
+}
+@media(max-width:820px){
+ .split,.split.wide,.split.earth,.split.economics,.split.quality-chart,.split.rail{grid-template-columns:1fr}.panel>.chart{max-height:270px}.ring .chart{width:202px}.ring{gap:25px}.keylist{max-width:340px}.navrow{align-items:flex-start;flex-direction:column-reverse;gap:0}.scenario>label{position:static;clip-path:none;width:auto;height:auto;overflow:visible}.scenario{flex-basis:auto!important;padding-bottom:1px}header{align-items:flex-start;flex-wrap:wrap;padding-top:20px;padding-bottom:16px;gap:15px}.actions{gap:7px}.sub{font-size:.9rem}.primary,.secondary,#export>summary{padding:10px 13px}.actions{margin-left:58px}#export>div{left:0;right:auto}.signal-list{grid-template-columns:repeat(2,minmax(0,1fr))}.brief{grid-template-columns:1fr;gap:12px}.brief h2{max-width:none}.app{padding:0 18px}.present .scenario{margin:10px 0}.p29 .verdict{gap:6px}.ring{flex-wrap:nowrap}.keylist{min-width:0}.view{gap:14px}
+}
+@media(max-width:610px){
+ .app{padding:0 14px}.logo{height:39px;width:39px;border-radius:9px}.logo svg{width:26px;height:26px}.mast{gap:10px}.sub i{display:block;height:0;overflow:hidden}.sub{line-height:1.55;font-size:.88rem}.supline{font-size:.69rem}
+ header h1{font-size:1.52rem}.actions{margin-left:49px}.scenario{font-size:.84rem;gap:7px}.scenario>label{max-width:110px}.scenario select{font-size:.875rem}.navrow{margin-bottom:14px}nav{gap:20px}nav button{font-size:.89rem;padding:15px 0 12px}.signal-list,.basis{grid-template-columns:1fr}
+ .keylist{max-width:none}.keylist>div{grid-template-columns:1fr auto}.keylist small{grid-column:2}.keylist .label{grid-row:span 2}.ring{gap:12px}.ring .chart{max-width:42%}.metric strong{font-size:1.19rem}.metric>span,.metric small{font-size:.81rem}.metric{padding:0 13px}.schedule .metric{padding:14px 12px}.panel{padding:16px}.measure{padding:15px 12px}.measure .barhead{flex-direction:column;align-items:start;gap:6px}.measure strong{font-size:1.36rem;overflow-wrap:anywhere}.measure small,.measure p,.measure .target{font-size:.82rem}.measures{gap:9px}.tag{font-size:.75rem!important}
+ .label{font-size:.82rem}.paneltitle p{font-size:.86rem}.checks>div,.gantt>div{grid-template-columns:minmax(100px,1fr) minmax(68px,1.4fr) 43px;font-size:.81rem}.checks>div>b,.gantt>div>b{font-size:.8rem}.lane,.gantt .lane,.stack{height:13px}
+ #pbar span{min-width:0;flex:1;font-size:.76rem}#pbar{padding:8px;gap:5px}#pbar button{font-size:.8rem;padding:9px}#pbar button#exit{background:none;border:0}
+ .savebar span{max-width:100%}.savebar button{width:100%}.groups fieldset{padding:10px 13px}.records summary{padding:12px 15px}.records summary small{display:none}.groups legend{font-size:.94rem}.brief p{font-size:.94rem}.brief .cap{font-size:.76rem}.brief{padding-top:17px}.label i{width:8px;height:8px}
+}
+@media(max-width:440px){.ring{gap:6px;flex-wrap:wrap}.ring .chart{width:160px;max-width:100%}.ring .keylist{min-width:100%}.keylist>div{grid-template-columns:1fr auto 55px;gap:12px}.keylist .label{grid-row:auto}.keylist small{grid-column:auto}.scenario>label{max-width:85px}.actions{margin-left:0}.metric strong{font-size:1.07rem}.measure strong{font-size:1.19rem}.measure .barhead b{font-size:.93rem}}
+@media print{*{print-color-adjust:exact}header{padding:8px 0}#pbar,.actions,nav,.scrub input,.savebar,.editintro button,#notice,#reset{display:none!important}.app{padding:0!important}.panel,.measure,.strip,.brief,.callout,.groups fieldset{break-inside:avoid}.tablebox{max-height:none;overflow:visible}table{font-size:8pt;white-space:normal}th,td{padding:6px}body{font-size:11pt}.panel>.chart{max-height:230px}.navrow{justify-content:flex-start}.scenario{padding:4px 0}.present .scenario{margin:0}.groups{grid-template-columns:1fr 1fr}}
+
+</style></head>
+<body class="p27"><a class="skip" href="#main">Skip to report</a>
+<div class="app"><header>
+<div class="mast"><a class="logo" aria-label="Sultan Alwajeeh construction portfolio" href="../../"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 29h26M10 29l5-26h2l5 26M9 9h14l-7-6-7 6zM6 16h20l-5-5m-10 0-5 5M5 19v-3m22 3v-3M12 18l8 9m0-9-8 9"/></svg></a>
+<div><p class="supline">Project 27 · Construction performance</p><h1>Jubail Power Substation</h1>
+<p class="sub"><b>Civil &amp; Electrical KPI Dashboard</b><i>·</i>SAR 240M simulation</p></div></div>
+<div class="actions"><details id="export"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg>Export</summary>
+<div><button data-export="csv">Download CSV</button><button data-export="brief">Meeting brief</button><button data-export="backup">Save scenario</button><button data-export="restore">Restore scenario</button><button data-export="print">Print current view</button></div></details><input hidden id="file" type="file" accept=".json,application/json" aria-label="Import scenario">
+<button id="present" class="primary" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 3h20M4 3v13h16V3M12 16v5m-4 0h8"/></svg><span id="present-text">Present</span></button></div>
+</header>
+<div class="navrow"><nav aria-label="Dashboard sections"><button data-page="0">Project overview</button><button data-page="1">Performance review</button><button data-page="2">Inputs</button><button data-page="3">Method</button></nav>
+<div class="scenario"><label for="choice">Reporting month</label><div class="selectbox"><select id="choice"><option value="0">31 Dec 2026</option><option value="1">30 Nov 2026</option><option value="2">31 Oct 2026</option></select></div><span id="edited" hidden>Edited</span><button id="reset" data-reset hidden>Reset</button></div></div>
+<main tabindex="-1" id="main"><noscript>A new substation will serve an industrial expansion in Jubail. The SAR 240M project includes foundations, cable trenches, a control building, transformers and switchgear. Enable JavaScript to use this interactive study.</noscript></main>
+<footer><b>Sultan Mohsen Alwajeeh</b><span>Independent civil engineering simulation · All data is fictional</span><a href="../../">Construction portfolio</a></footer>
+</div><div hidden id="pbar"><button id="prev">Back</button><span id="step"></span><button id="next">Next</button><button id="exit">Exit</button></div>
+<div id="notice" role="status" hidden></div>
+<script>(()=>{'use strict'; const C={"id":27,"slug":"27-jubail-substation-kpis","title":"Jubail Power Substation","subject":"Civil & Electrical KPI Dashboard","budget":240,"city":"Jubail","detail":"Performance review","short":"Track action closeout, costs, inspections and installation progress across civil and electrical works.","scope":"A new substation will serve an industrial expansion in Jubail. The SAR 240M project includes foundations, cable trenches, a control building, transformers and switchgear.","time":"Work started on 1 July 2026. The team is targeting handover by 30 June 2027. This review compares cumulative results with the plan at the selected month end.","ask":"Which work packages need attention before the next review?","date":"31 Dec 2026","tag":"Construction performance","choice":"Reporting month","groups":[["Safety & quality",[["closed","Actions closed on time","actions",0,5000,1,57],["due","Safety actions due","actions",1,5000,1,60],["passed","First inspection passes","checks",0,5000,1,176],["checked","Initial inspections","checks",1,5000,1,188]]],["Cost to date",[["civil","Civil works","SAR M",0,500,0.1,39.8],["plant","Electrical equipment","SAR M",0,500,0.1,65.4],["cables","Cables & installation","SAR M",0,500,0.1,21.6],["other","Controls & testing","SAR M",0,500,0.1,10],["allowed","Budget for completed work","SAR M",0.1,240,0.1,132]]],["Physical progress",[["actual","Accepted work","%",0,100,0.1,55],["planned","Scheduled work","%",0,100,0.1,59]]]],"presets":[["31 Dec 2026",{}],["30 Nov 2026",{"closed":45,"due":49,"passed":154,"checked":161,"civil":35.2,"plant":52.8,"cables":15,"other":7.4,"allowed":110.4,"actual":46,"planned":48}],["31 Oct 2026",{"closed":38,"due":40,"passed":114,"checked":118,"civil":30.2,"plant":38.4,"cables":9.4,"other":4.9,"allowed":84,"actual":35,"planned":35}]],"method":[["Safety","Divide actions closed by their due date by all safety actions due. The scenario target is at least 95%. This measures follow-up on safety actions. It does not measure incident frequency."],["Cost","Add the four recorded packages. Compare them with the separately entered budget for work completed by this review date. The full project budget is SAR 240M."],["Quality","Divide first-time passes by initial inspections. Exclude repeat checks. The target is at least 95%."],["Time","Subtract planned physical completion from accepted physical completion. A negative gap in percentage points indicates work behind plan. Earlier chart points stay fixed when the selected snapshot is edited."]],"skills":["Key Performance Indicators","Project Controls","Cost Management","Quality Management","Data Visualization"],"publicURL":"https://whcgdggj2s-byte.github.io/construction-portfolio/projects/27-jubail-substation-kpis/"};
+C.calc=function(v,idx){
+ const spend=[v.civil,v.plant,v.cables,v.other],cost=spend.reduce((a,b)=>a+b,0), quality=100*v.passed/v.checked,safety=100*v.closed/v.due;
+ const delta=+(cost-v.allowed).toFixed(6),gap=+(v.actual-v.planned).toFixed(6);
+ const planned=[6,14,24,35,48,59].slice(0,6-idx),actual=[5,13,24,35,46,55].slice(0,6-idx);
+ planned[planned.length-1]=v.planned;actual[actual.length-1]=v.actual;
+ return {cost,spend,delta,safety,quality,gap,actual,planned,months:["Jul","Aug","Sep","Oct","Nov","Dec"].slice(0,6-idx),flags:[safety>=95,delta<=0,quality>=95,gap>=0]};
+ };
+C.validate=function(v,idx){if(v.closed>v.due||v.passed>v.checked)return "Closed actions and passed inspections cannot exceed their respective totals.";
+ if(v.actual<[46,35,24][idx]||v.planned<[48,35,24][idx])return "Cumulative progress cannot be lower than the previous month. Check the trend before applying your changes.";
+ if(v.civil+v.plant+v.cables+v.other<=0)return "Enter at least one package cost.";};
+function setup(C,idx=0){
+ const v={};
+ for(const [,fields] of C.groups)for(const f of fields)v[f[0]]=f[6];
+ return Object.assign(v,C.presets[idx][1]);
+}
+function validate(C,v,idx){
+ if(!Number.isInteger(idx)||idx<0||idx>=C.presets.length||!v||typeof v!=="object"||Array.isArray(v))return "Select a valid scenario.";
+ const fields=C.groups.flatMap(g=>g[1]);
+ if(Object.keys(v).length!==fields.length)return "This set of assumptions is incomplete.";
+ for(const [key,name,,min,max,step] of fields){
+ const n=v[key];
+ if(!Number.isFinite(n)||n<min||n>max||Math.abs((n-min)/step-Math.round((n-min)/step))>1e-6)return name+" must be between "+min+" and "+max+" in steps of "+step+".";
+ }
+ return C.validate?.(v,idx)||"";
+}
+'use strict';
+const $=s=>document.querySelector(s);
+const $all=s=>Array.from(document.querySelectorAll(s));
+const esc=x=>String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const N=(v,d=0)=>Number(v).toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct=(v,d=1)=>N(v,d)+"%";
+const M=(n,d=2)=>"SAR "+N(n/1e6,d)+"M";
+const cash=n=>"SAR "+N(n);
+const k=n=>"SAR "+N(n/1000,0)+"k";
+const money=n=>Math.abs(n)>=1000000?M(n):cash(n);
+const amount=n=>Math.abs(n)>=1e6?N(n/1e6,2)+"M":Math.abs(n)>=1e3?N(n/1e3,1)+"k":N(n);
+const day=(iso,offset)=>new Date(Date.parse(iso+"T00:00:00Z")+86400000*offset).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
+const pp=n=>N(Math.abs(n),1)+" pp";
+const diff=(n,unit)=>Math.abs(n)<1e-7?"On target":N(Math.abs(n))+" "+unit+(Math.abs(n)===1?"":"s")+(n<0?" early":" late");
+const balance=n=>Math.abs(n)<.005?"At budget":money(Math.abs(n))+(n<0?" over budget":" under budget");
+const status=(v,t)=>`<span class="${v?'pos':'neg'}">${t}</span>`;
+const A="var(--accent)",B="var(--second)",G="var(--gray)",W="var(--amber)",P="var(--purple)",D="var(--deep)";
+const colors=[A,B,G,W,P,D];
+const pill=(text,color=A)=>`<span class="label"><i style="background:${color}"></i>${text}</span>`;
+const legend=items=>`<div class="legend">${items.map(([l,c])=>pill(l,c)).join('')}</div>`;
+function panel(title,sub,inner,action="",cls=""){
+ return `<section class="panel ${cls}"><div class="paneltitle"><div><h2>${title}</h2>${sub?`<p>${sub}</p>`:""}</div>${action}</div>${inner}</section>`;
+}
+function metric(name,value,foot,cls=""){
+ return `<div class="metric ${cls}"><span>${name}</span><strong>${value}</strong><small>${foot}</small></div>`;
+}
+const strip=(items,cls="")=>`<div class="strip ${cls}" style="--cols:${items.length}">${items.map(a=>metric(...a)).join("")}</div>`;
+const check=(ok,txt)=>`<span class="tag ${ok?"good":"bad"}">${ok?"✓":"!"} ${txt}</span>`;
+const tip=(head,copy,ok=true)=>`<aside class="callout ${ok?"ok":"warn"}"><strong>${head}</strong><span>${copy}</span></aside>`;
+function rows(headers,items,expanded=false,label="Detailed register"){
+ return `<details class="records" ${expanded?"open":""}><summary>${label}<small>${items.length} rows</small></summary><div class="tablebox" tabindex="0" role="region" aria-label="${label}"><table><thead><tr>${headers.map(h=>`<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${items.map(row=>`<tr>${row.map((v,i)=>i?`<td>${v}</td>`:`<th scope="row">${v}</th>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
+}
+const svg=(w,h,body,desc,cls="")=>`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(desc)}" class="chart ${cls}" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+const label=(x,y,s,size=13,color="var(--muted)",align="start",weight=500)=>`<text x="${x}" y="${y}" font-size="${size}" fill="${color}" font-weight="${weight}" text-anchor="${align}">${esc(s)}</text>`;
+const rule=(x,y,x2,y2,stroke="var(--grid)",dash="",width=1)=>`<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" stroke="${stroke}" stroke-width="${width}" stroke-dasharray="${dash||"none"}"/>`;
+const track=(p,color=A,target=null)=>`<div class="track"><div style="width:${Math.max(0,Math.min(100,p))}%;background:${color}"></div>${target===null?"":`<b style="left:${Math.min(100,target)}%"></b>`}</div>`;
+function barList(data,max,cls=""){
+ return `<div class="bars ${cls}">${data.map(([name,value,text,c])=>`<div><div class="barhead"><span>${name}</span><b>${text}</b></div>${track(100*value/(max||1),c)}</div>`).join('')}</div>`;
+}
+function ring(parts,center,unit,format=N,cls=""){
+ const total=parts.reduce((s,r)=>s+r[1],0);
+ let off=0;
+ const arcs=parts.map(([name,value,col])=>{
+ const p=total?value*100/total:0;
+ const arc=`<circle cx="100" cy="100" r="78" pathLength="100" stroke="${col}" stroke-width="23" fill="none" stroke-dasharray="${Math.max(0,p-(p>=99.995?0:Math.min(.46,p*.1)))} 100" stroke-dashoffset="${-off}" transform="rotate(-90 100 100)"><title>${name} · ${format(value)} · ${pct(p)}</title></circle>`;
+ off+=p;return arc;
+ }).join("");
+ return `<div class="ring ${cls}">${svg(200,200,'<circle cx="100" cy="100" r="78" fill="none" stroke="var(--grid)" stroke-width="23"/>'+arcs+label(100,99,center,center.length>7?20:26,"var(--ink)","middle",750)+label(100,120,unit,13,"var(--muted)","middle"),parts.map(z=>z[0]+" "+format(z[1])).join(", "))}<div class="keylist">${parts.map(([l,num,col])=>`<div>${pill(l,col)}<b>${format(num)}</b><small>${pct(total?100*num/total:0)}</small></div>`).join("")}</div></div>`;
+}
+function lineplot(series,ticks,max,format,selected=-1,note=""){
+ const mobile=window.innerWidth<600, w=mobile?388:670,h=mobile?236:230,l=52,r=w-29,t=18,b=h-33;
+ const n=series[0][0].length,x=i=>l+i*(r-l)/Math.max(1,n-1),y=a=>b-(a/max)*(b-t);
+ let body="";
+ for(let k=0;k<5;k++){const a=max*k/4;body+=rule(l,y(a),r,y(a))+label(l-9,y(a)+5,format(a),mobile?14:13,"var(--muted)","end");}
+ for(const [i,text] of ticks)body+=label(x(i),b+23,text,mobile?14:13,"var(--muted)","middle");
+ let desc=[];
+ series.forEach(([data,col,name,dashed],j)=>{
+ const path=data.map((a,i)=>(i?"L":"M")+x(i).toFixed(2)+","+y(a).toFixed(2)).join(" ");
+ if(!j)body+=`<defs><linearGradient id="fillcurve" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${col}" stop-opacity=".17"/><stop offset="1" stop-color="${col}" stop-opacity=".01"/></linearGradient></defs><path d="${path}L${r},${b} L${l},${b} Z" fill="url(#fillcurve)"/>`;
+ body+=`<path d="${path}" fill="none" stroke="${col}" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${dashed?'6 6':'none'}"/>`;
+ if(selected>=0&&!j)body+=rule(x(selected),t,x(selected),b,"var(--muted)","4 5");
+ data.forEach((a,i)=>{const marked=n<=10||i===selected;
+ body+=`<circle cx="${x(i)}" cy="${y(a)}" r="${marked?(i===selected?6:4.2):3}" fill="${col}" opacity="${marked?1:0}" stroke="var(--panel)" stroke-width="1.8"><title>${esc(name)} · ${n>10?'Month '+(i+1):ticks[i][1]} · ${format(a,true)}</title></circle>`;});
+ desc.push(name+" "+format(data[selected>=0?selected:n-1],true));
+ });
+ return svg(w,h,body,note+" "+desc.join(", "));
+}
+function range(id,title,min,max,value,display){
+ return `<div class="scrub"><div><label for="${id}">${title}</label><output for="${id}">${display}</output></div><input type="range" id="${id}" min="${min}" max="${max}" value="${value}" step="1" aria-valuetext="${display}"><div><small>${min}</small><small>${max}</small></div></div>`;
+}
+function overviewFooter(){
+ return `<section class="brief"><div><p class="cap">Project overview</p><h2>${C.ask}</h2></div><div><p>${C.scope}</p><p>${C.time}</p></div></section>`;
+}
+function inputForm(v){
+ return `<form id="inputs"><div class="editintro"><div><h2>Edit assumptions</h2><p>Change the figures, then apply them to refresh the analysis. M = million · k = thousand · pp = percentage points.</p></div><button class="secondary" type="button" data-reset>Reset selection</button></div><div class="groups">${C.groups.map(([group,fields],i)=>`<fieldset><legend>${group}</legend>${fields.map(([key,title,unit,min,max,step])=>`<label class="field"><span>${title} <small>${unit}</small></span><input type="number" name="${key}" id="n-${key}" value="${v[key]}" min="${min}" max="${max}" step="${step}" required inputmode="decimal"></label>`).join("")}</fieldset>`).join("")}</div><div class="savebar"><span role="alert" id="validation">Edits are saved in this browser when applied.</span><button type="submit" class="primary">Apply changes</button></div></form>`;
+}
+function methodPage(){
+ return `<div class="basis">${C.method.map(([head,detail])=>panel(head,"",`<p class="prose">${detail}</p>`)).join("")}</div>${overviewFooter()}<div class="note">All quantities, dates, prices and results are illustrative. Edited scenarios stay in this browser. Export a backup to move a scenario between devices.</div>`;
+}
+
+
+function view(v,r,detail){
+ const spend=r.spend.map((n,i)=>[["Civil works","Equipment","Installation","Controls"][i],n,colors[i]]);
+ const actions=[
+ ["Safety",r.safety>=95?"Keep the closeout review on schedule.":"Review missed action dates with the safety lead.",v.closed+" of "+v.due+" actions on time",N(v.due-v.closed)+" missed the deadline"],
+ ["Cost",r.delta>0?"Check package costs against the budget for completed work.":"Review commitments before month end.",M(r.cost*1e6,1)+" spent",balance(-r.delta*1e6)],
+ ["Quality",r.quality>=95?"Continue first-pass sampling.":"Review failed inspections by work package before repeating the work.",v.passed+" of "+v.checked+" passed first time",N(v.checked-v.passed)+" required follow-up"],
+ ["Time",r.gap<0?"Identify delayed work fronts before reallocating labour.":"Confirm upcoming installation milestones.",pct(v.actual)+" accepted",r.gap===0?"On plan":pp(r.gap)+(r.gap<0?" behind":" ahead")]];
+ const info=[
+ ["Safety","On-time actions",pct(r.safety),95,r.safety,"≥ 95%",actions[0][2],B],
+ ["Cost","Actual spend",M(r.cost*1e6,1),v.allowed/Math.max(r.cost,v.allowed)*90,r.cost/Math.max(r.cost,v.allowed)*90,"≤ "+M(v.allowed*1e6,1),actions[1][3],W],
+ ["Quality","First-pass rate",pct(r.quality),95,r.quality,"≥ 95%",actions[2][2],A],
+ ["Time","Physical progress",pct(v.actual),v.planned,v.actual,"≥ "+pct(v.planned),actions[3][3],P]];
+ if(detail){
+ const deltas=r.months.map((m,i)=>[m+" 2026",pct(r.planned[i]),pct(r.actual[i]),N(r.actual[i]-r.planned[i],1)+" pp"]);
+ return `<div class="signal-list">${actions.map(([key,action,val,gap],i)=>`<section class="panel"><div class="barhead"><h2>${key}</h2>${check(r.flags[i],r.flags[i]?"On target":"Review")}</div><b>${val}</b><p>${gap}</p><p class="prose">${action}</p></section>`).join("")}</div>
+ <div class="split">${panel("Spend by work package","Cumulative cost · SAR millions",barList(spend.map(([a,n,c])=>[a,n,M(n*1e6,1),c]),Math.max(...r.spend)))}${panel("Review priorities","Targets assessed independently",`<div class="focus"><strong>${r.flags.filter(Boolean).length} / 4</strong><div>targets met</div></div><p class="prose">${r.flags.every(Boolean)?"All four measures meet their thresholds. Confirm the inspection and cost records cover the same reporting date.":"Follow up on "+actions.filter((a,i)=>!r.flags[i]).map(a=>a[0].toLowerCase()).join(", ")+". Check supporting records before revising the forecast."}</p>`)}</div>
+ ${rows(["Month","Planned","Accepted","Gap"],deltas,true,"Monthly progress register")}${rows(["Package","Cost to date","Share of cost"],spend.map(([s,n])=>[s,cash(n*1e6),pct(n/r.cost*100)]),false,"Cost register")}`;
+ }
+ const tiles=info.map(([name,what,val,t,p,target,foot,col],i)=>`<div class="panel measure" style="--measure:${col}"><div class="barhead"><b>${name}</b>${check(r.flags[i],r.flags[i]?"On target":"Review")}</div><p>${what}</p><strong>${val}</strong>${track(p,col,t)}<div class="target">Target ${target}</div><small>${foot}</small></div>`).join("");
+ return `<div class="measures">${tiles}</div><div class="split wide">
+ ${panel("Project progress","Cumulative work completed · 2026",lineplot([[r.actual,A,"Accepted"],[r.planned,G,"Planned",true]],r.months.map((n,i)=>[i,n]),Math.min(100,Math.ceil(Math.max(...r.planned,...r.actual)/20)*20),(n,d)=>pct(n,d?1:0),-1,"Progress to date")+`<div class="chartfoot">${status(r.gap>=0,actions[3][3])}<span>Planned ${pct(v.planned)} · Actual ${pct(v.actual)}</span></div>`,legend([["Actual",A],["Planned",G]]))}
+ ${panel("Where the money went","Cumulative costs by package · SAR millions",ring(spend,N(r.cost,1)+"M","SAR spent",n=>N(n,1))+`<div class="chartfoot"><span>Budget for work completed</span><b>${M(v.allowed*1e6,1)}</b></div>`)}
+ </div>`;
+}
+'use strict';
+let page=0,idx=0,v=setup(C),week=0,show=false,edited=false,timer,restoreWarning=false;
+const storage="alwajeeh.project."+C.id+".v1";
+const tabs=["Project overview",C.detail,"Inputs","Method"];
+function packet(){return {schema:1,project:C.id,idx,values:v}}
+function restore(q){
+ if(!q||q.schema!==1||q.project!==C.id)throw Error("Use a scenario file from this project.");
+ const error=validate(C,q.values,q.idx);if(error)throw Error(error);
+ idx=q.idx;v=q.values;week=0;
+}
+function toast(s){const node=$("#notice");node.textContent=s;node.hidden=false;clearTimeout(timer);timer=setTimeout(()=>node.hidden=true,4200)}
+function save(){try{localStorage.setItem(storage,JSON.stringify(packet()));return true}catch{toast("Changes applied. Use Export to keep a copy outside this browser.");return false}}
+try{const q=localStorage.getItem(storage);if(q)restore(JSON.parse(q))}catch{restoreWarning=true}
+function updateIndicator(){
+ const d=setup(C,idx);edited=Object.keys(d).some(x=>d[x]!==v[x]);
+ $("#choice").value=idx;$("#edited").hidden=!edited;$("#reset").hidden=!edited;
+}
+function render(keepRange=false){
+ updateIndicator();
+ const main=$("#main");
+ const content=page===2?inputForm(v):page===3?methodPage():view(v,C.calc(v,idx),page===1)+(page===0?overviewFooter():"");
+ if(keepRange){
+ const old=main.querySelector(".scrub"),tmp=document.createElement("template");tmp.innerHTML=content;
+ const neo=tmp.content.querySelector(".scrub");
+ if(old&&neo){
+ // Preserve the active slider node while refreshing all other figures.
+ const oldPanel=old.closest(".panel");const newPanel=neo.closest(".panel");
+ oldPanel.querySelectorAll(":scope > :not(.scrub)").forEach(x=>x.remove());
+ for(const el of Array.from(newPanel.children))if(!el.classList.contains("scrub"))oldPanel.insertBefore(el,old);
+ old.querySelector("output").textContent=neo.querySelector("output").textContent;
+ old.querySelector("input").setAttribute("aria-valuetext",neo.querySelector("input").getAttribute("aria-valuetext"));
+ const oldPair=oldPanel.closest(".split"),newPair=newPanel.closest(".split");
+ Array.from(oldPair.children).forEach((x,i)=>{if(x!==oldPanel)x.replaceWith(newPair.children[i].cloneNode(true));});
+ Array.from(main.children).forEach((x,i)=>{if(x!==oldPair)x.replaceWith(tmp.content.children[i].cloneNode(true));});
+ return;
+ }}
+ main.innerHTML=content;
+ $all("button[data-page]").forEach(b=>{if(+b.dataset.page===page)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
+ $("#step").textContent=(page+1)+" / 4 · "+tabs[page];$("#prev").disabled=!page;$("#next").textContent=page===3?"Overview":"Next";
+}
+function navigate(n){
+ page=n;render();$("#main").focus({preventScroll:true});window.scrollTo(0,0);
+ const target=$('button[aria-current]');if(target)target.parentElement.scrollLeft=Math.max(0,target.offsetLeft-24);
+}
+function applyPreset(n){
+ idx=n;v=setup(C,n);week=0;save();render();toast(C.presets[n][0]+" applied");
+}
+$("#choice").addEventListener("change",e=>applyPreset(+e.target.value));
+$("#main").addEventListener("input",e=>{
+ const n=e.target.valueAsNumber;
+ if(e.target.id==="month"){v.months=n;save();render(true)}
+ if(e.target.id==="week"){week=n;render(true)}
+});
+$("#main").addEventListener("submit",e=>{
+ e.preventDefault();
+ const f=e.target, obj={};
+ for(const el of f.querySelectorAll("input[type=number]"))obj[el.name]=el.valueAsNumber;
+ const error=validate(C,obj,idx);if(error){$("#validation").textContent=error;$("#validation").className="neg";return}
+ v=obj;week=0;const saved=save();navigate(0);if(saved)toast("Updated and saved on this device.");
+});
+function present(to){
+ show=to;document.body.classList.toggle("present",to);$("#pbar").hidden=!to;
+ $("#present-text").textContent=to?"Exit":"Present";$("#present").setAttribute("aria-pressed",String(to));navigate(to?0:page);
+}
+const next=()=>navigate((page+1)%4);
+const prev=()=>navigate(Math.max(page-1,0));
+$("#next").onclick=next;$("#prev").onclick=prev;$("#exit").onclick=()=>present(false);
+$("#present").onclick=()=>present(!show);
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape"){$("#export").open=false;if(show)present(false);return}
+ if(!show||e.target.closest("input,select,textarea,summary,[contenteditable]")||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.key==="ArrowRight"){e.preventDefault();next()}else if(e.key==="ArrowLeft"){e.preventDefault();prev()}
+});
+function download(data,ext,mime){
+ const href=URL.createObjectURL(new Blob([data],{type:mime}));
+ const a=document.createElement("a");a.href=href;a.download=C.slug+"."+ext;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),3000);
+}
+function csv(){
+ const data=[["Project",C.title,C.subject],["Basis","Fictional simulation",C.presets[idx][0],edited?"Edited":"Preset"],["Project budget",C.budget,"SAR M"],[],["Input","Value","Unit","Group"]];
+ for(const [section,fields] of C.groups)for(const [key,name,unit] of fields)data.push([name,v[key],unit,section]);
+ data.push([],["Result","Value","Unit or index"]);
+ const r=C.calc(v,idx);
+ for(const [name,value] of Object.entries(r)){
+ if(Array.isArray(value)){
+ if(value[0]&&typeof value[0]==="object"){const names=Object.keys(value[0]);data.push([],[name,...names]);value.forEach((row,i)=>data.push([i+1,...names.map(key=>Array.isArray(row[key])?row[key].join(" "):row[key])]))}
+ else data.push([name,...value]);
+ }else data.push([name,value]);
+ }
+ const main=document.createElement("div");main.innerHTML=view(v,r,true);
+ for(const table of main.querySelectorAll("table")){data.push([],[table.closest("details").querySelector("summary").firstChild.textContent]);for(const tr of table.rows)data.push(Array.from(tr.cells,c=>c.textContent))}
+ return "\uFEFF"+data.map(row=>row.map(s=>'"'+String(typeof s==="number"?+s.toFixed(6):s).replace(/"/g,'""')+'"').join(",")).join("\r\n");
+}
+function brief(){
+ const div=document.createElement("div");
+ div.innerHTML=view(v,C.calc(v,idx),false);
+ const bullets=Array.from(div.querySelectorAll(".metric,.measure,.callout,.week-detail,.verdict,.chartfoot,.routecard,.note")).filter(el=>!el.parentElement.closest(".routecard")).map(el=>Array.from(el.children).filter(n=>!n.matches(".track,.scrub")).map(n=>n.textContent.trim()).filter(Boolean).join(" · "));
+ return [C.title+" | "+C.subject,"Sultan Mohsen Alwajeeh · Fictional portfolio simulation",C.presets[idx][0]+(edited?" · Edited":""),"",C.ask,C.scope,C.time,"",...bullets,"",...C.method.map(x=>x.join(" — ")),"",location.protocol==="file:"?C.publicURL:location.origin+location.pathname].join("\n");
+}
+document.addEventListener("click",e=>{
+ if(!e.target.closest("#export"))$("#export").open=false;
+ const b=e.target.closest("button");if(!b)return;
+ if(b.hasAttribute("data-page"))navigate(+b.dataset.page);
+ if(b.hasAttribute("data-reset"))applyPreset(idx);
+ if(b.dataset.export){
+ $("#export").open=false;
+ switch(b.dataset.export){
+ case "csv":download(csv(),"csv","text/csv;charset=utf-8");break;
+ case "brief":download(brief(),"txt","text/plain;charset=utf-8");break;
+ case "backup":download(JSON.stringify(packet(),null,2),"json","application/json");break;
+ case "restore":$("#file").click();break;
+ case "print":window.print();break;
+ }}
+});
+$("#file").onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;
+ try{if(f.size>65536)throw Error("Select a small scenario JSON file.");restore(JSON.parse(await f.text()));const ok=save();navigate(0);if(ok)toast("Scenario restored.")}
+ catch(err){toast(err instanceof SyntaxError?"This file is not a valid scenario.":err.message)}
+ finally{e.target.value=""}
+};
+let mobileClass=window.innerWidth<620;
+window.addEventListener("resize",()=>{const now=window.innerWidth<620;if(mobileClass!==now&&page===0)render();mobileClass=now;});
+render();
+if(restoreWarning)toast("The saved scenario could not be loaded. Showing the base case.");
+
+
+})();</script></body></html>

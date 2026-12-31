@@ -1,12 +1,15 @@
 # Portfolio publication sequence
 
-User preference recorded 29 November 2026: publish four KPI dashboards, then one normal construction decision dashboard. Repeat this five-project pattern. A normal dashboard can compare cost, quality and time but should have its own task and visual structure rather than a four-KPI monitoring layout.
+The five projects released on 31 December 2026 include one KPI dashboard and four decision tools. Each uses fictional data.
 
-| Projects | Type | State |
+| Projects | Scope | Type |
 |---|---|---|
-| 22–25 | Four KPI dashboards: Yanbu, Abha, Dammam, Jazan | Published |
-| 26 | Normal dashboard: Riyadh Logistics Park pavement value engineering | Current release |
-| 27–30 | Four KPI dashboards, with different scopes and designs | Future work, not created |
-| 31 | One normal construction decision dashboard | Future work, not created |
+| 22–25 | Yanbu, Abha, Dammam and Jazan | Four KPI dashboards |
+| 26 | Riyadh Logistics Park | Pavement alternatives |
+| 27 | Jubail Power Substation | Safety, cost, quality and time KPIs |
+| 28 | Madinah Rail Depot | Material balance and fleet sizing |
+| 29 | Jeddah Waterfront | Rent or buy a piling rig |
+| 30 | Riyadh Rail Viaduct | Precast girder deliveries and erection |
+| 31 | Al Khobar Data Centre | Testing sequence and handover |
 
-Every dashboard requires a dedicated project overview, clearly fictional data, a distinct design, useful charts and percentages, cost/quality/time context, responsive layouts and a stable public link. Each four-KPI study should cover safety, cost, quality and time. Carry the sequence forward when the user requests more dashboards; this file does not schedule or automatically create future work.
+The portfolio standard covers project context, simulation labels, distinct layouts, editable assumptions, cost, quality and timing. Keep the published URLs in LINKEDIN_LINKS.md.
