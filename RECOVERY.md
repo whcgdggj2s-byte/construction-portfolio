@@ -2,7 +2,19 @@
 
 The portfolio contains 26 fictional construction-management dashboards. Keep the username `whcgdggj2s-byte`, repository `construction-portfolio`, and existing project folders unchanged to preserve GitHub Pages addresses. Full URLs are in LINKEDIN_LINKS.md.
 
-## Recovery copies
+## Active backup · 31 December 2026
+
+The independent public copy is at https://sultan-civil-portfolio.kindheartedolive2.chatgpt.site/
+
+Both hosts use the same path under the portfolio root. If GitHub Pages is unavailable, replace the leading `https://whcgdggj2s-byte.github.io/construction-portfolio/` with `https://sultan-civil-portfolio.kindheartedolive2.chatgpt.site/` and keep the rest of the address unchanged. The backup serves the portfolio directory, all 26 dashboards and their preview files. It has its own publication history. Refresh the backup after intentional primary changes.
+
+When GitHub Pages serves this site's `404.html` for a known project address, the browser opens the matching dashboard on the backup host. This applies to the folder with or without the final slash and to its explicit `index.html`. Other addresses offer a choice of directories. The page does not send query parameters or fragments. This requires a working GitHub Pages domain and JavaScript. An outage of GitHub Pages itself requires the separate backup link. A preview crawler can still receive HTTP 404.
+
+The `recovery/verified-2026-12-31` branch preserves the 26-project version at `bb8479a50770063d54e00114528cefdeb839858b`. Restore only the missing files from that checkpoint at their original paths, then recheck the public address. Preserve subsequent work, the current monitor and the current fallback page.
+
+When adding another project, preserve its URL in LINKEDIN_LINKS.md. Publish and check the secondary copy before extending the backup job and 404 route list. Test a restored page by opening the published folder URL.
+
+## Earlier recovery copies
 
 `Sultan_21_Project_Recovery.zip` is the complete 21-project recovery package. It contains the published website, a portable copy for another static host, editable source for projects 15–21, original archives for projects 1–14, a full Git bundle, checksums and restoration instructions. Keep a downloaded copy in a separate location under your control.
 
@@ -18,11 +30,14 @@ Restore the website files at their original paths on `main`, with Pages publishi
 
 ## Integrity checks
 
-`.github/workflows/portfolio-reliability.yml` checks the portfolio index, 26 dashboard pages and their preview assets: 54 files in total. Each check requires HTTP 200, the expected MIME type and an exact Git blob content hash. Intentional edits must also update the corresponding expected hash.
+`.github/workflows/portfolio-reliability.yml` checks the portfolio index, 26 dashboard pages and their preview assets: 54 files in total. Each check requires HTTP 200, the expected MIME type and an exact Git blob content hash. It also compares the 27 public folder URLs to the respective index files. A separate job opens the backup homepage and 26 project URLs and checks for a successful HTML response with the intended title. Intentional edits must also update the corresponding expected hash. If a title changes, update the backup check after refreshing the backup.
 
-The checker runs daily at 02:17 UTC (05:17 Saudi Arabia time), on relevant main-branch changes and when started manually. A push check can precede the Pages deployment; if an intentional update is still publishing, wait for Pages to finish and rerun the failed check. It reports errors; it does not automatically restore files. Notification delivery depends on GitHub account settings.
+The checker runs daily at 02:17 UTC (05:17 Saudi Arabia time), on relevant main-branch changes and when started manually. A push check can precede the Pages deployment; if an intentional update is still publishing, wait for Pages to finish and rerun the failed check. It reports errors; it does not automatically restore files. Notification delivery depends on GitHub account settings. Scheduled runs may start late. GitHub disables scheduled workflows in public repositories after 60 days without repository activity. If needed, enable the workflow from the Actions tab. This affects monitoring separately from hosting.
 
 ## Official references
+
+- https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows
+- https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site
 
 - https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository
 - https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages

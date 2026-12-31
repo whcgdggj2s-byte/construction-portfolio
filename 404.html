@@ -1,1 +1,78 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Project not found</title><body style="font:18px Arial;padding:40px"><h1>Project not found</h1><p>Please return to the portfolio and choose a project.</p><a href="/construction-portfolio/">Open portfolio</a></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Find a project | Sultan Mohsen Alwajeeh</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#20364b;font:1rem/1.55 'Segoe UI',Arial,sans-serif}
+main{width:min(41rem,90%);margin:clamp(3rem,13vh,8rem) auto;padding:clamp(1.2rem,5vw,3rem);background:white;border:1px solid #dce3eb;border-top:4px solid #346eae;border-radius:5px}
+p{margin:.75rem 0;color:#455d73;max-width:55ch}h1{font-size:clamp(1.65rem,5vw,2.1rem);line-height:1.2;margin:1.35rem 0 .5rem}
+strong{color:#295d95;font-size:.875rem;text-transform:uppercase;letter-spacing:.065em}
+nav{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.65rem}a{display:inline-block;font-weight:600;color:#214a75;padding:.7rem .95rem;border:1px solid #97b2ce;border-radius:.3rem;text-decoration:none}
+a:first-child{background:#224f80;color:white;border-color:#224f80}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #cd6905;outline-offset:3px}
+footer{font-size:.9rem;color:#49647c;margin-top:2rem}
+</style>
+</head>
+<body>
+<main>
+<strong>Construction portfolio</strong>
+<h1 id="title">Find the project</h1>
+<p id="note">This address is unavailable. Browse the project list or open the backup portfolio to find the study.</p>
+<nav aria-label="Portfolio links"><a href="/construction-portfolio/">Browse projects</a><a id="backup" href="https://sultan-civil-portfolio.kindheartedolive2.chatgpt.site/">Open backup portfolio</a></nav>
+<footer>Sultan Mohsen Alwajeeh · Civil engineering</footer>
+</main>
+<script>
+(() => {
+  'use strict';
+  // Only published routes may redirect. Keep this list in step with verified backup releases.
+  const root = '/construction-portfolio/';
+  const backup = 'https://sultan-civil-portfolio.kindheartedolive2.chatgpt.site/';
+  const routes = [
+    "",
+    "projects/01-riyadh-construction-kpis/",
+    "projects/02-jeddah-hospital-mep/",
+    "projects/03-taif-water-network/",
+    "projects/04-dammam-logistics-hub/",
+    "projects/05-school-extension/",
+    "projects/06-jeddah-apartments/",
+    "projects/07-al-khobar-hospital-procurement/",
+    "projects/08-jeddah-hotel-changes/",
+    "projects/09-dammam-hospital-lookahead/",
+    "projects/10-riyadh-office-design/",
+    "projects/11-al-khobar-payment-review/",
+    "projects/12-jeddah-interchange-risk/",
+    "projects/13-riyadh-schedule-recovery/",
+    "projects/14-jeddah-concrete-quality/",
+    "projects/15-jeddah-road-tender/",
+    "projects/16-riyadh-crew-productivity/",
+    "projects/17-madinah-supplier-performance/",
+    "projects/18-qassim-earned-value/",
+    "projects/19-makkah-cash-flow/",
+    "projects/20-jeddah-pmo-report/",
+    "projects/21-tabuk-material-efficiency/",
+    "projects/22-yanbu-pumping-kpis/",
+    "projects/23-abha-road-kpis/",
+    "projects/24-dammam-cold-storage-kpis/",
+    "projects/25-jazan-school-kpis/",
+    "projects/26-riyadh-pavement-value-engineering/"
+];
+  const path = location.pathname;
+  const route = routes.find(key => {
+    const url = root + key;
+    return path === url || path === url + 'index.html' || path === url.slice(0, -1);
+  });
+  if (route === undefined) return;
+  const destination = backup + route;
+  const link = document.getElementById('backup');
+  link.href = destination;
+  link.textContent = route ? 'Open backup dashboard' : 'Open backup portfolio';
+  document.getElementById('title').textContent = 'Opening the backup copy';
+  document.getElementById('note').textContent = 'The original address is unavailable. If the saved version does not open automatically, use the backup link below.';
+  location.replace(destination);
+})();
+</script>
+</body>
+</html>

@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/portfolio-reliability.yml"
+      - "404.html"
       - "index.html"
       - "projects/**"
   workflow_dispatch:
@@ -58,5 +59,76 @@ jobs:
               for result in results:
                   if not result["ok"]:
                       print("::error::Check failed at " + result["url"])
+              raise SystemExit(1)
+          PY
+
+  check-backup-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check the independent portfolio and its 26 public dashboard links
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures, html, json, re, time, urllib.request
+          BASE = "https://sultan-civil-portfolio.kindheartedolive2.chatgpt.site/"
+          # The independent copy is a dated release. Change this list after publishing a new one.
+          PAGES = {
+              "": "Sultan Mohsen Alwajeeh | Civil Engineering Portfolio",
+              "projects/01-riyadh-construction-kpis/": "Riyadh Construction KPI Dashboard | Fictional course project",
+              "projects/02-jeddah-hospital-mep/": "Jeddah Hospital MEP | Construction KPI Dashboard",
+              "projects/03-taif-water-network/": "Taif Water Network | Construction KPI Dashboard",
+              "projects/04-dammam-logistics-hub/": "Dammam Logistics Hub | Construction Delivery Board",
+              "projects/05-school-extension/": "School Extension | Construction Decision Planner",
+              "projects/06-jeddah-apartments/": "Jeddah Apartments | Handover Board",
+              "projects/07-al-khobar-hospital-procurement/": "Al Khobar Hospital | Procurement Planner",
+              "projects/08-jeddah-hotel-changes/": "Jeddah Hotel | Construction Change Board",
+              "projects/09-dammam-hospital-lookahead/": "Dammam Hospital Expansion | Construction Lookahead Planner",
+              "projects/10-riyadh-office-design/": "Riyadh Office Tower | Design Coordination Desk",
+              "projects/11-al-khobar-payment-review/": "Al Khobar Residential District | Monthly Payment Review",
+              "projects/12-jeddah-interchange-risk/": "Jeddah Road Interchange | Construction Risk Review",
+              "projects/13-riyadh-schedule-recovery/": "Riyadh Distribution Centre | Schedule Recovery Planner",
+              "projects/14-jeddah-concrete-quality/": "Jeddah Residential Towers | Concrete Quality & Rework Review",
+              "projects/15-jeddah-road-tender/": "Jeddah Connector Road | Tender Comparison",
+              "projects/16-riyadh-crew-productivity/": "Riyadh Industrial Park | Crew & Productivity Planner",
+              "projects/17-madinah-supplier-performance/": "Madinah Outpatient Centre | Supplier Performance & Expediting",
+              "projects/18-qassim-earned-value/": "Qassim Water Storage | Earned Value & Cost Forecast",
+              "projects/19-makkah-cash-flow/": "Makkah Hotel Fit-out | Cash Flow & Working Capital",
+              "projects/20-jeddah-pmo-report/": "Jeddah Capital Programme | PMO Exception Report",
+              "projects/21-tabuk-material-efficiency/": "Tabuk Community Housing | Materials, Waste & Carbon Review",
+              "projects/22-yanbu-pumping-kpis/": "Yanbu Pumping Station | Four-KPI Control Room",
+              "projects/23-abha-road-kpis/": "Abha Mountain Access Road | Four-KPI Route Monitor",
+              "projects/24-dammam-cold-storage-kpis/": "Dammam Cold-storage Warehouse | Four-KPI Supply & Installation Desk",
+              "projects/25-jazan-school-kpis/": "Jazan School Campus | Four-KPI Opening Readiness",
+              "projects/26-riyadh-pavement-value-engineering/": "Riyadh Logistics Park | Pavement Value Engineering Studio"
+          }
+
+          def verify_page(entry):
+              path, expected = entry
+              url = BASE + path
+              for attempt in range(3):
+                  try:
+                      req = urllib.request.Request(url, headers={"User-Agent":"SultanPortfolioIntegrityCheck/1.0"})
+                      with urllib.request.urlopen(req, timeout=20) as response:
+                          data = response.read(2_000_000).decode("utf-8")
+                          match = re.search(r"<title[^>]*>(.*?)</title>", data, re.I | re.S)
+                          title = html.unescape(match[1]).strip() if match else ""
+                          if (response.status == 200 and response.headers.get_content_type() == "text/html"
+                                  and response.geturl().startswith(BASE) and title == expected):
+                              return {"url":url,"ok":True}
+                          error = "Wrong page, response type or status"
+                  except Exception as exc:
+                      error = type(exc).__name__ + " " + str(exc)
+                  if attempt < 2:
+                      time.sleep(3 * (attempt+1))
+              return {"url":url, "ok":False, "error":error}
+
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+              results = list(pool.map(verify_page, PAGES.items()))
+          failed = [r for r in results if not r["ok"]]
+          print(json.dumps({"checked_backup_links":len(results), "failed":failed}, indent=2))
+          for result in failed:
+              print("::error::Check failed at " + result["url"])
+          if failed:
               raise SystemExit(1)
           PY
