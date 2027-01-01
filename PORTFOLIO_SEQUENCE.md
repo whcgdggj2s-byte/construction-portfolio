@@ -1,6 +1,6 @@
 # Portfolio publication sequence
 
-The release on 1 January 2027 adds one KPI dashboard and three decision tools. Each project uses fictional data.
+Projects 36–40 include one KPI dashboard and four decision tools. Each project uses fictional data.
 
 | Projects | Scope | Type |
 |---|---|---|
@@ -15,5 +15,10 @@ The release on 1 January 2027 adds one KPI dashboard and three decision tools. E
 | 33 | Jeddah Sports Arena | Rebar cutting patterns and waste |
 | 34 | Riyadh Airport Apron | Critical path and delay analysis |
 | 35 | Yanbu Industrial Campus | Solar carport investment review |
+| 36 | Jeddah Garden Villas | Handover KPIs for six blocks |
+| 37 | Jubail Switchgear Plant | Panel fit, production variation and rework |
+| 38 | Tabuk Wind Farm | Transformer supply allocation |
+| 39 | Al Ahsa Irrigation Network | Pipe size and pumping cost |
+| 40 | Riyadh Medical Campus | BIM clash coordination |
 
 The portfolio standard covers project context, simulation labels, distinct layouts, editable assumptions, cost, quality and timing. Keep the published URLs in LINKEDIN_LINKS.md.

@@ -41,6 +41,13 @@ Use the matching URL when attaching a dashboard to a LinkedIn project. All proje
 | 33 | Jeddah Sports Arena — Rebar Cutting & Waste Planner | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/33-jeddah-rebar-cutting/) |
 | 34 | Riyadh Airport Apron — Critical Path & Delay Analysis | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/34-riyadh-apron-schedule/) |
 | 35 | Yanbu Industrial Campus — Solar Carport Investment Review | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/35-yanbu-solar-carports/) |
+| 36 | Jeddah Garden Villas — Handover KPI Dashboard | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/36-jeddah-handover-kpis/) |
+| 37 | Jubail Switchgear Plant — Panel Fit & Process Capability | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/37-jubail-panel-quality/) |
+| 38 | Tabuk Wind Farm — Transformer Order Allocation | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/38-tabuk-transformer-orders/) |
+| 39 | Al Ahsa Irrigation Network — Pipe Size & Pumping Cost | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/39-al-ahsa-pumping-cost/) |
+| 40 | Riyadh Medical Campus — BIM Clash Coordination | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/40-riyadh-bim-coordination/) |
+
+Projects 36–40 cover handover KPIs, panel quality, transformer procurement, pumping cost and BIM coordination.
 
 Projects 32–35 cover underground cable progress, rebar cutting, the critical path and solar carports.
 

@@ -1,12 +1,12 @@
 # Sultan Mohsen Alwajeeh — Construction Portfolio
 
-Thirty-five interactive civil engineering and project management studies covering planning, procurement, cost, quality, risk and project delivery. All project data is fictional and presented as portfolio simulations.
+Forty interactive civil engineering and project management studies covering planning, procurement, cost, quality, risk and project delivery. All project data is fictional and presented as portfolio simulations.
 
 The complete website source is stored in this repository. The dashboards use plain HTML, CSS and JavaScript; no build service, API key or application server is required.
 
 ## Website structure
 
-- `index.html`: portfolio directory with links to all 35 studies.
+- `index.html`: portfolio directory with links to all 40 studies.
 - `projects/`: each dashboard has its own stable folder and `index.html`.
 - Project preview images are included beside their dashboard.
 - `.nojekyll`: serves the static files directly on GitHub Pages.
@@ -28,3 +28,5 @@ Project 26 adds a Pavement Value Engineering Studio for Riyadh Logistics Park. I
 Projects 27–31 add a civil and electrical KPI dashboard, an earthworks and haulage planner, a discounted piling rig cost comparison, a precast girder schedule and a commissioning review. Each includes editable scenarios, calculation notes, a presentation view and exports. See [source and tests](source/projects-27-31/) and [project links](LINKEDIN_LINKS.md).
 
 Projects 32–35 add a cable installation KPI dashboard, a rebar cutting planner, a critical path analysis and an investment review for solar carports. Each opening chart has an adjustable input. See [models and tests](source/projects-32-35/) and [dashboard links](LINKEDIN_LINKS.md).
+
+Projects 36–40 add a villa handover KPI dashboard, a switchgear panel quality study, a transformer allocation planner, an irrigation energy comparison and an interactive BIM issue register. See [models and tests](source/projects-36-40/) and [dashboard links](LINKEDIN_LINKS.md).
