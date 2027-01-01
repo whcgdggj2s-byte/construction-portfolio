@@ -1,6 +1,6 @@
 # Portfolio publication sequence
 
-Projects 36–40 include one KPI dashboard and four decision tools. Each project uses fictional data.
+Projects 36–40 and 41–45 each include one KPI dashboard and four decision tools. Each project uses fictional data.
 
 | Projects | Scope | Type |
 |---|---|---|
@@ -20,5 +20,10 @@ Projects 36–40 include one KPI dashboard and four decision tools. Each project
 | 38 | Tabuk Wind Farm | Transformer supply allocation |
 | 39 | Al Ahsa Irrigation Network | Pipe size and pumping cost |
 | 40 | Riyadh Medical Campus | BIM clash coordination |
+| 41 | Dammam Container Terminal | Quay construction KPIs |
+| 42 | Jeddah Electric Bus Depot | Overnight charging and site demand |
+| 43 | Makkah Mountain Tunnel | Monte Carlo cost risk and contingency |
+| 44 | Riyadh Office Tower | Fit-out staffing and floor sequences |
+| 45 | Al Kharj Precast Yard | Cement orders and weekly stock |
 
 The portfolio standard covers project context, simulation labels, distinct layouts, editable assumptions, cost, quality and timing. Keep the published URLs in LINKEDIN_LINKS.md.

@@ -46,6 +46,13 @@ Use the matching URL when attaching a dashboard to a LinkedIn project. All proje
 | 38 | Tabuk Wind Farm — Transformer Order Allocation | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/38-tabuk-transformer-orders/) |
 | 39 | Al Ahsa Irrigation Network — Pipe Size & Pumping Cost | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/39-al-ahsa-pumping-cost/) |
 | 40 | Riyadh Medical Campus — BIM Clash Coordination | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/40-riyadh-bim-coordination/) |
+| 41 | Dammam Container Terminal — Quay Construction KPI Dashboard | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/41-dammam-quay-kpis/) |
+| 42 | Jeddah Electric Bus Depot — Overnight Charging Planner | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/42-jeddah-bus-charging/) |
+| 43 | Makkah Mountain Tunnel — Cost Risk & Contingency | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/43-makkah-tunnel-risk/) |
+| 44 | Riyadh Office Tower — Floor-by-Floor Fit-Out Planner | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/44-riyadh-fit-out/) |
+| 45 | Al Kharj Precast Yard — Cement Inventory Planner | [Open dashboard](https://whcgdggj2s-byte.github.io/construction-portfolio/projects/45-al-kharj-cement-stock/) |
+
+Projects 41–45 cover quay construction KPIs, overnight charging, cost risk, fit-out scheduling and cement inventory.
 
 Projects 36–40 cover handover KPIs, panel quality, transformer procurement, pumping cost and BIM coordination.
 
